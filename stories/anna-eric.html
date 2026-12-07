@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Anna &amp; Eric · A love story · Elara Rose (preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="../img/A91A8601.jpg">
+<style>
+:root{--bg:#F3F0E9;--alt:#EEE7DB;--ink:#503A29;--deep:#362418;--mid:#8C7464;--soft:#AB988F;--pill:#DBD4CB;--rule:#cfc5b8;--sans:'Manrope',system-ui,sans-serif;--serif:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:auto}
+a{color:inherit}
+.it{font-family:var(--serif);font-style:italic;font-weight:400}
+.label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mid)}
+.ulink{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.wrap{max-width:1360px;margin:0 auto;padding:0 60px}
+/* nav (Elara original) */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--bg);height:20px}
+.navcard{position:absolute;left:50%;transform:translateX(-50%);top:0;width:1040px;max-width:calc(100% - 80px);height:48px;background:var(--bg);border-radius:0 0 14px 14px;display:flex;align-items:center;justify-content:space-between;padding:0 10px 0 22px}
+.logo{font-family:var(--serif);font-style:italic;font-size:22px;text-decoration:none;color:var(--ink)}
+.links{display:flex;align-items:center;gap:26px;font-size:14px}
+.links a{text-decoration:none}.links a.on{border-bottom:1px solid var(--ink)}
+.btn{background:var(--ink);color:var(--bg)!important;border-radius:4px;padding:8px 14px;font-weight:600;font-size:14px;text-decoration:none}
+.burger{display:none}
+
+/* cover: split, text left, one tall portrait right */
+.cover{display:grid;grid-template-columns:5fr 6fr;min-height:100vh}
+.cover .txt{padding:130px 70px 56px 60px;display:flex;flex-direction:column;justify-content:space-between;gap:50px}
+.crumb{display:flex;justify-content:space-between}
+.crumb a{text-decoration:none}
+h1{font-family:var(--serif);font-weight:400;font-size:clamp(84px,8.4vw,136px);line-height:.92;letter-spacing:-.025em}
+h1 i{display:block}
+h1 .amp{font-style:italic;color:var(--soft);font-size:.62em;margin-right:.22em}
+.story{max-width:440px;margin:40px 0 38px}
+.story p{font-size:16.5px;line-height:1.7}
+.story p+p{margin-top:14px}
+.story p:first-child::first-line{letter-spacing:.02em}
+.facts{display:grid;grid-template-columns:1fr 1fr;gap:0 30px;border-top:1px solid var(--rule)}
+.facts div{display:flex;justify-content:space-between;gap:12px;padding:11px 0;border-bottom:1px solid var(--rule);font-size:13.5px}
+.facts dt{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--mid);padding-top:2px}
+.facts dd{color:var(--soft)}
+.facts dd.on{color:var(--ink)}
+.cover .ph{position:relative;overflow:hidden}
+.cover .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 20%}
+
+/* album: prints on a 12-col wall, no cards, natural ratios (no crops) */
+.album{padding-top:40px}
+.spread{display:grid;grid-template-columns:repeat(12,1fr);column-gap:28px;align-items:start;margin-top:120px}
+.f{margin:0}
+.f figcaption{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--soft);margin-top:10px}
+.edge{margin-top:140px}
+.edge img{width:100%;object-fit:cover}
+.mark{display:flex;align-items:baseline;gap:22px;padding-top:200px}
+.mark::after{content:"";flex:1;height:1px;background:var(--rule);transform:translateY(-8px)}
+.mark .mt{font-family:var(--serif);font-style:italic;font-size:38px;line-height:1}
+.mark .label{min-width:84px}
+
+/* contact sheet */
+.sheet{background:var(--alt);margin-top:110px;padding:70px 0 80px}
+.shead{display:flex;justify-content:space-between;align-items:baseline;gap:40px;margin-bottom:34px}
+.shead p{font-size:20px;letter-spacing:-.01em}
+.shead .it{font-size:21px}
+.cells{display:grid;grid-template-columns:repeat(5,1fr);gap:14px 14px}
+.cell img{aspect-ratio:3/2;object-fit:cover;filter:saturate(.92)}
+.cell span{display:block;font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--mid);margin-top:7px;font-weight:500}
+.cell.pick{position:relative}
+.cell.pick::before{content:"";position:absolute;inset:-7px -7px 15px -7px;border:1.5px solid var(--ink);border-radius:50% / 46%;transform:rotate(-2.5deg);pointer-events:none}
+.cell.pick span{color:var(--ink);font-weight:600}
+
+/* night */
+.night{background:var(--ink);color:var(--bg);margin-top:200px;padding:20px 0 170px}
+.night .mark::after{background:rgba(243,240,233,.2)}
+.night .label{color:var(--soft)}
+.night .f figcaption{color:#9a8475}
+
+/* close */
+.words{padding:170px 0 0;text-align:center}
+.words .q{font-family:var(--serif);font-style:italic;font-size:38px;line-height:1.25;max-width:860px;margin:26px auto 0;color:var(--soft)}
+.words .who{margin-top:22px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mid)}
+.next{margin-top:170px;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.next .wrap{display:grid;grid-template-columns:1fr auto;align-items:center;gap:40px;padding-top:56px;padding-bottom:56px}
+.next a.go{text-decoration:none;display:block}
+.next b{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:96px;line-height:1;letter-spacing:-.02em;margin-top:16px;transition:color .3s}
+.next a.go:hover b{color:var(--mid)}
+.next .thumb{width:240px;aspect-ratio:4/5;overflow:hidden}
+.next .thumb img{height:100%;object-fit:cover;object-position:50% 30%}
+.next .all{display:block;margin-top:26px}
+.plan{padding:110px 0 30px;text-align:center}
+.plan p{font-size:26px;letter-spacing:-.01em;margin-bottom:24px}
+footer{padding:90px 0 40px}
+footer .grid{display:grid;grid-template-columns:5fr 2fr 2fr 3fr;gap:40px}
+.sig{font-family:var(--serif);font-style:italic;font-size:64px;line-height:1}
+footer h4{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mid);margin-bottom:14px}
+footer ul{list-style:none;font-size:14px;line-height:2}
+footer a{text-decoration:none}
+.legal{display:flex;justify-content:space-between;margin-top:70px;font-size:12px;color:var(--mid)}
+
+/* frame counter (desktop) */
+.count{position:fixed;left:26px;bottom:30px;z-index:40;display:flex;flex-direction:column;align-items:center;gap:6px;width:56px;opacity:0;transition:opacity .4s;pointer-events:none;color:var(--ink)}
+.count.on{opacity:1}
+.count b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:34px;line-height:1}
+.count .of,.count .sec{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--mid)}
+.count .sec{writing-mode:vertical-rl;transform:rotate(180deg);order:-1;margin-bottom:12px}
+.count.dark{color:var(--bg)}.count.dark .of,.count.dark .sec{color:var(--soft)}
+.sticky{display:none}
+@media (max-width:1300px){.count{display:none}}
+
+@media (max-width:820px){
+  .wrap{padding:0 20px}
+  .nav{height:64px}
+  .navcard{width:100%;max-width:100%;height:64px;border-radius:0;padding:0 20px}
+  .links{display:none}.logo{font-size:20px}
+  .burger{display:block;width:22px;height:14px;position:relative;border:0;background:none}
+  .burger i{position:absolute;left:0;right:0;height:1.5px;background:var(--ink)}
+  .burger i:nth-child(1){top:0}.burger i:nth-child(2){top:6px}.burger i:nth-child(3){top:12px}
+  .cover{display:flex;flex-direction:column;min-height:0}
+  .cover .txt{display:contents}
+  .cover .top{order:1;padding:94px 20px 0}
+  .cover .ph{order:2;aspect-ratio:4/5;margin-top:30px}
+  .cover .bottom{order:3;padding:34px 20px 0}
+  h1{font-size:76px;margin-top:30px}
+  .story{margin-top:0}
+  .facts{grid-template-columns:1fr;margin-top:34px}
+  .spread{display:block;margin-top:0}
+  .f{margin-top:56px!important}
+  .m-f{width:100%}.m-l{width:80%}.m-r{width:80%;margin-left:auto}.m-s{width:58%;margin-left:auto;margin-right:auto}
+  .edge{margin-top:56px}
+  .edge img{aspect-ratio:4/3!important}
+  .edge figcaption{padding:0 20px}
+  .mark{padding-top:110px;gap:14px}
+  .mark .mt{font-size:30px}.mark .label{min-width:0}
+  .sheet{margin-top:56px;padding:44px 0 50px}
+  .shead{flex-direction:column;gap:10px;margin-bottom:24px}
+  .shead p{font-size:18px}
+  .cells{grid-template-columns:repeat(2,1fr);gap:12px}
+  .cell.pick::before{inset:-5px -5px 13px -5px}
+  .night{margin-top:110px;padding:0 0 100px}
+  .words{padding:100px 0 0}.words .q{font-size:26px}
+  .next{margin-top:100px}
+  .next .wrap{grid-template-columns:1fr 96px;gap:18px;padding-top:36px;padding-bottom:36px}
+  .next b{font-size:44px}
+  .next .thumb{width:96px}
+  .plan{padding:70px 0 20px}.plan p{font-size:21px}
+  footer{padding:70px 0 110px}
+  footer .grid{grid-template-columns:1fr 1fr;gap:36px 20px}
+  footer .grid>div:first-child{grid-column:1/-1}
+  .sig{font-size:48px}
+  .legal{flex-direction:column;gap:6px;margin-top:40px}
+  .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--ink);color:var(--bg);border-radius:10px;height:52px;align-items:center;justify-content:space-between;padding:0 20px;text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;border:1px solid rgba(243,240,233,.15);transition:transform .3s}
+  .sticky span{font-family:var(--serif);font-style:italic;text-transform:none;letter-spacing:0;font-size:15px;font-weight:400;color:#DBD4CB}
+  .sticky.hide{transform:translateY(90px)}
+}
+@media (prefers-reduced-motion:no-preference){.f img{opacity:0;transition:opacity .7s ease}.f.in img{opacity:1}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="navcard">
+    <a class="logo" href="../index.html">ElaraRose</a>
+    <nav class="links">
+      <a href="../about.html">About</a><a class="on" href="../portfolio.html">Portfolio</a><a href="../experience.html">Investment</a><a href="#">Journal</a>
+      <a class="btn" href="../inquire.html">Inquire</a>
+    </nav>
+    <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<!-- Cover: the story told in words first, one portrait -->
+<section class="cover" id="cover">
+  <div class="txt">
+    <div class="top">
+      <div class="crumb"><a class="label" href="../portfolio.html">← Love stories</a><span class="label">No. 01 of 04</span></div>
+      <h1><i>Anna</i><i><span class="amp">&amp;</span>Eric</i></h1>
+    </div>
+    <div class="bottom">
+      <div class="story">
+        <p>The day began slowly, in a cabin in the pines: a dress in the window, a veil caught in the doorway, buttons done up one at a time.</p>
+        <p>They said their vows under tall trees in front of the people they love, then slipped down to the water while the light went gold.</p>
+        <p>The night was a tent, a cake covered in orchids, and a dance floor that never emptied.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Venue</dt><dd>Venue name</dd></div>
+        <div><dt>Place</dt><dd>City, State</dd></div>
+        <div><dt>Season</dt><dd>Season, year</dd></div>
+        <div><dt>Planner</dt><dd>Planner name</dd></div>
+        <div><dt>Florals</dt><dd>Florist name</dd></div>
+        <div><dt>The album</dt><dd class="on">30 of 553 frames</dd></div>
+      </dl>
+    </div>
+  </div>
+  <div class="ph"><img src="../img/A91A8601.jpg" alt="Anna and Eric walking down the dock" fetchpriority="high"></div>
+</section>
+
+<!-- The album -->
+<main class="album">
+<div class="mark wrap" data-sec="Getting ready"><span class="label">1:30 PM</span><span class="mt">Getting ready</span></div>
+<div class="wrap"><div class="spread "><figure class="f m-l" style="grid-column:2/6;margin-top:0px" data-n="01"><img src="../img/A91A7337.jpg" width="1200" height="1800" alt="The wedding dress hanging in a cabin window" loading="lazy"><figcaption>01 · Fr. 7337</figcaption></figure><figure class="f m-r" style="grid-column:8/12;margin-top:180px" data-n="02"><img src="../img/A91A7345.jpg" width="1200" height="1800" alt="Anna doing her hair in a mirror" loading="lazy"><figcaption>02 · Fr. 7345</figcaption></figure></div><div class="spread "><figure class="f m-f" style="grid-column:4/12;margin-top:0px" data-n="03"><img src="../img/A91A7735.jpg" width="1200" height="800" alt="A veil thrown in the air in the cabin doorway" loading="lazy"><figcaption>03 · Fr. 7735</figcaption></figure></div><div class="spread "><figure class="f m-r" style="grid-column:1/6;margin-top:0px" data-n="04"><img src="../img/3U2A4111.jpg" width="1200" height="1800" alt="Buttons done up on the back of the dress" loading="lazy"><figcaption>04 · Fr. 4111</figcaption></figure><figure class="f m-s" style="grid-column:7/10;margin-top:260px" data-n="05"><img src="../img/A91A7373.jpg" width="1200" height="1800" alt="Eric getting ready with a friend" loading="lazy"><figcaption>05 · Fr. 7373</figcaption></figure></div><div class="spread "><figure class="f m-s" style="grid-column:2/5;margin-top:320px" data-n="06"><img src="../img/A91A7603.jpg" width="1200" height="1800" alt="Anna looking back over her shoulder" loading="lazy"><figcaption>06 · Fr. 7603</figcaption></figure><figure class="f m-l" style="grid-column:7/12;margin-top:0px" data-n="07"><img src="../img/A91A7748.jpg" width="1200" height="1800" alt="Anna on the cabin balcony in her veil" loading="lazy"><figcaption>07 · Fr. 7748</figcaption></figure></div></div>
+<div class="mark wrap" data-sec="The vows"><span class="label">4:00 PM</span><span class="mt">The vows</span></div>
+<figure class="edge f" data-n="08"><img src="../img/3U2A4160.jpg" alt="The ceremony under the pines" loading="lazy" style="aspect-ratio:2/1;object-position:50% 55%"><figcaption class="wrap">08 · Fr. 4160</figcaption></figure>
+<div class="wrap"><div class="spread "><figure class="f m-f" style="grid-column:1/8;margin-top:0px" data-n="09"><img src="../img/A91A8347.jpg" width="1200" height="800" alt="Guests seated for the ceremony in the forest" loading="lazy"><figcaption>09 · Fr. 8347</figcaption></figure><figure class="f m-r" style="grid-column:9/13;margin-top:220px" data-n="10"><img src="../img/A91A8403.jpg" width="1200" height="800" alt="Eric reading his vows, in black and white" loading="lazy"><figcaption>10 · Fr. 8403</figcaption></figure></div><div class="spread "><figure class="f m-l" style="grid-column:4/9;margin-top:0px" data-n="11"><img src="../img/A91A8467.jpg" width="1200" height="1800" alt="The first kiss" loading="lazy"><figcaption>11 · Fr. 8467</figcaption></figure><figure class="f m-f" style="grid-column:10/13;margin-top:420px" data-n="12"><img src="../img/A91A8388.jpg" width="1200" height="800" alt="Anna and Eric at the altar" loading="lazy"><figcaption>12 · Fr. 8388</figcaption></figure></div></div>
+<div class="mark wrap" data-sec="The people"><span class="label">4:45 PM</span><span class="mt">The people</span></div>
+<div class="wrap"><div class="spread "><figure class="f m-r" style="grid-column:2/7;margin-top:0px" data-n="13"><img src="../img/A91A7776.jpg" width="1200" height="1800" alt="Anna with two guests in the forest" loading="lazy"><figcaption>13 · Fr. 7776</figcaption></figure><figure class="f m-f" style="grid-column:8/13;margin-top:260px" data-n="14"><img src="../img/A91A7784.jpg" width="1200" height="800" alt="Anna kissed on both cheeks" loading="lazy"><figcaption>14 · Fr. 7784</figcaption></figure></div><div class="spread "><figure class="f m-f" style="grid-column:1/9;margin-top:0px" data-n="15"><img src="../img/A91A7878.jpg" width="1200" height="800" alt="Anna with her bridesmaids" loading="lazy"><figcaption>15 · Fr. 7878</figcaption></figure></div><div class="spread "><figure class="f m-l" style="grid-column:3/7;margin-top:0px" data-n="16"><img src="../img/A91A8239.jpg" width="1200" height="1800" alt="A long hug between two guests" loading="lazy"><figcaption>16 · Fr. 8239</figcaption></figure><figure class="f m-f" style="grid-column:8/12;margin-top:240px" data-n="17"><img src="../img/A91A7556.jpg" width="1200" height="800" alt="Eric in the pines" loading="lazy"><figcaption>17 · Fr. 7556</figcaption></figure></div><div class="spread "><figure class="f m-f" style="grid-column:5/13;margin-top:0px" data-n="18"><img src="../img/A91A7471.jpg" width="1200" height="800" alt="Eric with his groomsmen" loading="lazy"><figcaption>18 · Fr. 7471</figcaption></figure></div></div>
+<div class="mark wrap" data-sec="Golden hour"><span class="label">6:30 PM</span><span class="mt">Golden hour</span></div>
+<section class="sheet"><div class="wrap"><div class="shead"><span class="label">Contact sheet · 10 of 553 frames</span><p>Twenty minutes at the water. <span class="it">This is how one frame gets chosen.</span></p></div><div class="cells"><div class="cell"><img src="../img/A91A8555.jpg" alt="" loading="lazy"><span>8555</span></div><div class="cell"><img src="../img/A91A8559.jpg" alt="" loading="lazy"><span>8559</span></div><div class="cell"><img src="../img/A91A8597.jpg" alt="" loading="lazy"><span>8597</span></div><div class="cell"><img src="../img/A91A8601.jpg" alt="" loading="lazy"><span>8601</span></div><div class="cell"><img src="../img/A91A8570.jpg" alt="" loading="lazy"><span>8570</span></div><div class="cell"><img src="../img/A91A8636.jpg" alt="" loading="lazy"><span>8636</span></div><div class="cell"><img src="../img/A91A8633.jpg" alt="" loading="lazy"><span>8633</span></div><div class="cell pick"><img src="../img/A91A8735.jpg" alt="" loading="lazy"><span>8735  · pick</span></div><div class="cell"><img src="../img/A91A8736.jpg" alt="" loading="lazy"><span>8736</span></div><div class="cell"><img src="../img/A91A8746.jpg" alt="" loading="lazy"><span>8746</span></div></div></div></section>
+<figure class="edge f" data-n="19"><img src="../img/A91A8735.jpg" alt="Anna and Eric on the beach as the light goes gold" loading="lazy" style="aspect-ratio:3/2"><figcaption class="wrap">19 · Fr. 8735</figcaption></figure>
+<div class="wrap"><div class="spread "><figure class="f m-l" style="grid-column:1/5;margin-top:0px" data-n="20"><img src="../img/A91A8570.jpg" width="1200" height="1800" alt="A kiss under the veil" loading="lazy"><figcaption>20 · Fr. 8570</figcaption></figure><figure class="f m-r" style="grid-column:5/9;margin-top:180px" data-n="21"><img src="../img/A91A8633.jpg" width="1200" height="1800" alt="Hands and rings" loading="lazy"><figcaption>21 · Fr. 8633</figcaption></figure><figure class="f m-s" style="grid-column:9/13;margin-top:360px" data-n="22"><img src="../img/A91A8746.jpg" width="1200" height="1800" alt="Anna turning in her dress by the lake" loading="lazy"><figcaption>22 · Fr. 8746</figcaption></figure></div><div class="spread "><figure class="f m-f" style="grid-column:3/11;margin-top:0px" data-n="23"><img src="../img/A91A8559.jpg" width="1200" height="800" alt="Anna and Eric on the dock" loading="lazy"><figcaption>23 · Fr. 8559</figcaption></figure></div></div>
+<section class="night">
+<div class="mark wrap" data-sec="The night"><span class="label">9:30 PM</span><span class="mt">The night</span></div>
+<div class="wrap"><div class="spread "><figure class="f m-s" style="grid-column:2/6;margin-top:0px" data-n="24"><img src="../img/A91A9036.jpg" width="1200" height="1800" alt="The welcome sign in the pines" loading="lazy"><figcaption>24 · Fr. 9036</figcaption></figure><figure class="f m-r" style="grid-column:7/12;margin-top:160px" data-n="25"><img src="../img/A91A9181.jpg" width="1200" height="1800" alt="The first dance" loading="lazy"><figcaption>25 · Fr. 9181</figcaption></figure></div><div class="spread "><figure class="f m-f" style="grid-column:1/9;margin-top:0px" data-n="26"><img src="../img/A91A9199.jpg" width="1200" height="800" alt="Dancing under the tent" loading="lazy"><figcaption>26 · Fr. 9199</figcaption></figure><figure class="f m-f" style="grid-column:9/13;margin-top:300px" data-n="27"><img src="../img/A91A9247.jpg" width="1200" height="800" alt="The cake" loading="lazy"><figcaption>27 · Fr. 9247</figcaption></figure></div><div class="spread "><figure class="f m-s" style="grid-column:3/6;margin-top:0px" data-n="28"><img src="../img/A91A9053.jpg" width="1200" height="1800" alt="The sweetheart table" loading="lazy"><figcaption>28 · Fr. 9053</figcaption></figure><figure class="f m-f" style="grid-column:7/13;margin-top:120px" data-n="29"><img src="../img/A91A9261.jpg" width="1200" height="800" alt="Anna dancing in light trails" loading="lazy"><figcaption>29 · Fr. 9261</figcaption></figure></div><div class="spread "><figure class="f m-f" style="grid-column:2/10;margin-top:0px" data-n="30"><img src="../img/A91A9262.jpg" width="1200" height="800" alt="One last dance" loading="lazy"><figcaption>30 · Fr. 9262</figcaption></figure></div></div></section>
+</main>
+
+<section class="words">
+  <div class="wrap">
+    <span class="label">In their words</span>
+    <p class="q">[ A line from Anna &amp; Eric about their day goes here. ]</p>
+    <p class="who">Anna &amp; Eric</p>
+  </div>
+</section>
+
+<section class="next">
+  <div class="wrap">
+    <div>
+      <span class="label">Next love story · No. 02</span>
+      <a class="go" href="#"><b>Maya &amp; Sebastian →</b></a>
+      <a class="ulink all" href="../portfolio.html">All love stories</a>
+    </div>
+    <a class="thumb" href="#"><img src="../stock/confetti.jpg" alt="" loading="lazy"></a>
+  </div>
+</section>
+<section class="plan">
+  <div class="wrap">
+    <p>Planning a day of <span class="it">your own?</span></p>
+    <a class="ulink" href="../inquire.html">Begin your inquiry</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div><p class="sig">Elara Rose</p></div>
+      <div><h4>Explore</h4><ul><li><a href="../about.html">About</a></li><li><a href="../portfolio.html">Portfolio</a></li><li><a href="../experience.html">Investment</a></li><li><a href="#">Journal</a></li></ul></div>
+      <div><h4>Offerings</h4><ul><li>Weddings</li><li>Elopements</li><li>Engagements</li><li>Couples</li></ul></div>
+      <div><h4>Where I photograph</h4><ul><li>Salt Lake City</li><li><a href="../locations/park-city.html">Park City &amp; Deer Valley</a></li><li>Sundance &amp; Provo</li><li>Moab &amp; Southern Utah</li><li>Destination</li></ul></div>
+    </div>
+    <div class="legal"><span>© Elara Rose 2027 · Demo photos by Gabrielle</span><span>Terms · Privacy</span></div>
+  </div>
+</footer>
+
+<div class="count" id="count" aria-hidden="true"><b id="cn">01</b><span class="of">/ 30</span><span class="sec" id="cs"></span></div>
+<a class="sticky" href="../inquire.html" id="sticky">Inquire <span>Now booking 2027 · 2028</span></a>
+
+<script>
+const figs=[...document.querySelectorAll('.f')];
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -6% 0px'});
+figs.forEach(f=>io.observe(f));
+const cnt=document.getElementById('count'),cn=document.getElementById('cn'),cs=document.getElementById('cs'),marks=[...document.querySelectorAll('.mark')],night=document.querySelector('.night');
+function upd(){const mid=innerHeight*.55;let cur=null;for(const f of figs){if(f.getBoundingClientRect().top<mid)cur=f}
+  let sec='';for(const m of marks){if(m.getBoundingClientRect().top<mid)sec=m.dataset.sec}
+  const al=document.querySelector('.album').getBoundingClientRect();
+  const y=innerHeight-60,onEdge=[...document.querySelectorAll('.edge img')].some(e=>{const r=e.getBoundingClientRect();return r.top<y&&r.bottom>y-120});
+  cnt.classList.toggle('on',!!cur&&al.bottom>innerHeight*.5&&!onEdge);
+  if(cur){cn.textContent=cur.dataset.n;cs.textContent=sec}
+  const nr=night.getBoundingClientRect();cnt.classList.toggle('dark',nr.top<innerHeight-60&&nr.bottom>innerHeight-20)}
+addEventListener('scroll',upd,{passive:true});upd();
+const st=document.getElementById('sticky');
+new IntersectionObserver(es=>es.forEach(e=>st.classList.toggle('hide',e.isIntersecting)),{threshold:0.15}).observe(document.getElementById('cover'));
+</script>
+</body>
+</html>

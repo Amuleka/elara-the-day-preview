@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio · Love stories · Elara Rose (preview)</title>
+<meta name="description" content="Weddings and elopements photographed by Elara Rose in Utah and around the world, each told as one whole day.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F3F0E9;--alt:#EEE7DB;--ink:#503A29;--deep:#362418;--mid:#8C7464;--soft:#AB988F;--pill:#DBD4CB;--rule:#cfc5b8;--sans:'Manrope',system-ui,sans-serif;--serif:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.it{font-family:var(--serif);font-style:italic;font-weight:400}
+.label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mid)}
+.ulink{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.card{border-radius:16px;overflow:hidden}
+.cap{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--soft);margin-top:10px}
+
+/* nav (Elara original) */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--bg);height:20px}
+.navcard{position:absolute;left:50%;transform:translateX(-50%);top:0;width:1040px;max-width:calc(100% - 80px);height:48px;background:var(--bg);border-radius:0 0 14px 14px;display:flex;align-items:center;justify-content:space-between;padding:0 10px 0 22px}
+.logo{font-family:var(--serif);font-style:italic;font-size:22px;text-decoration:none;color:var(--ink)}
+.links{display:flex;align-items:center;gap:26px;font-size:14px}
+.links a{text-decoration:none}.links a.on{border-bottom:1px solid var(--ink)}
+.btn{background:var(--ink);color:var(--bg)!important;border-radius:4px;padding:8px 14px;font-weight:600;font-size:14px;text-decoration:none}
+.burger{display:none}
+
+
+/* header + filter */
+.top{padding:160px 0 0}
+.top .grid{display:flex;justify-content:space-between;align-items:end;gap:60px;border-bottom:1px solid var(--ink);padding-bottom:26px}
+h1{font-family:var(--serif);font-weight:400;font-size:88px;line-height:.98;letter-spacing:-.025em;margin-top:20px}
+h1 i{display:block;padding-left:1.1em}
+.filter{display:flex;gap:6px;flex-wrap:wrap}
+.filter button{background:none;border:1px solid var(--rule);border-radius:999px;padding:8px 16px;font:inherit;font-size:13px;color:var(--ink);cursor:pointer}
+.filter button sup{font-size:10px;color:var(--mid);margin-left:3px}
+.filter button.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+.filter button.on sup{color:var(--pill)}
+.meta{display:flex;justify-content:space-between;padding-top:14px}
+
+/* featured story: cover + contact strip */
+.feat{padding:70px 0 0}
+.feat a{display:grid;grid-template-columns:8fr 4fr;gap:56px;text-decoration:none;color:inherit;align-items:end}
+.feat .cover{aspect-ratio:3/2}
+.feat .cover img{object-position:50% 55%;transition:transform .9s ease}
+.feat a:hover .cover img{transform:scale(1.025)}
+.strip{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin-top:10px}
+.strip span{display:block}
+.strip img{aspect-ratio:1/1;border-radius:4px}
+.strip small{display:block;font-size:9.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-top:5px}
+.feat .t .no{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--soft)}
+.feat .t b{display:block;white-space:nowrap;font-family:var(--serif);font-style:italic;font-weight:400;font-size:58px;line-height:1;margin:14px 0 16px}
+.feat .t p{color:#5f4a3b;max-width:330px}
+.facts{margin:26px 0 30px;border-top:1px solid var(--rule)}
+.facts div{display:flex;justify-content:space-between;padding:9px 0;border-bottom:1px solid var(--rule);font-size:14px}
+.facts dt{font-size:10.5px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--mid);padding-top:2px}
+
+/* catalogue: staggered 3-col */
+.cat{padding:150px 0 0}
+.cat .head{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:50px}
+.cat h2{font-weight:400;font-size:44px;letter-spacing:-.03em}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:70px 40px}
+.item{text-decoration:none;color:inherit;display:block}
+.item:nth-child(3n+2){margin-top:110px}
+.item .ph{aspect-ratio:4/5;position:relative}
+.item .ph img{transition:transform .9s ease}
+.item:hover .ph img{transform:scale(1.03)}
+.item .go{position:absolute;left:18px;bottom:16px;z-index:2;font-size:11px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--bg);opacity:0;transform:translateY(6px);transition:.4s}
+.item:hover .go{opacity:1;transform:none}
+.item .ln{display:flex;justify-content:space-between;margin-top:16px}
+.item b{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:30px;line-height:1.15;margin-top:6px}
+.item small{font-size:13px;color:var(--mid)}
+.item.hide{display:none}
+
+/* ask for a full gallery */
+.ask{margin:170px 0 0;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
+.ask .wrap{display:grid;grid-template-columns:1fr auto;gap:60px;align-items:center;padding-top:64px;padding-bottom:64px}
+.ask p{font-family:var(--serif);font-size:38px;line-height:1.2;letter-spacing:-.015em;max-width:760px}
+.ask small{display:block;font-family:var(--sans);font-size:15px;color:#5f4a3b;margin-top:14px;letter-spacing:0}
+.ask .btn2{background:var(--ink);color:var(--bg);text-decoration:none;border-radius:4px;padding:15px 26px;font-weight:600;font-size:14px;white-space:nowrap}
+
+footer{padding:110px 0 40px}
+footer .grid{display:grid;grid-template-columns:5fr 2fr 2fr 3fr;gap:40px}
+.sig{font-family:var(--serif);font-style:italic;font-size:64px;line-height:1}
+footer h4{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mid);margin-bottom:14px}
+footer ul{list-style:none;font-size:14px;line-height:2}
+footer a{text-decoration:none}
+.legal{display:flex;justify-content:space-between;margin-top:70px;font-size:12px;color:var(--mid)}
+.sticky{display:none}
+@media (max-width:820px){
+  .wrap{padding:0 20px}
+  .nav{height:64px}
+  .navcard{width:100%;max-width:100%;height:64px;border-radius:0;padding:0 20px}
+  .links{display:none}.logo{font-size:20px}
+  .burger{display:block;width:22px;height:14px;position:relative;border:0;background:none}
+  .burger i{position:absolute;left:0;right:0;height:1.5px;background:var(--ink)}
+  .burger i:nth-child(1){top:0}.burger i:nth-child(2){top:6px}.burger i:nth-child(3){top:12px}
+  footer{padding:70px 0 110px}
+  footer .grid{grid-template-columns:1fr 1fr;gap:36px 20px}
+  footer .grid>div:first-child{grid-column:1/-1}
+  .sig{font-size:48px}
+  .legal{flex-direction:column;gap:6px;margin-top:40px}
+  .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--ink);color:var(--bg);border-radius:10px;height:52px;align-items:center;justify-content:space-between;padding:0 20px;text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;border:1px solid rgba(243,240,233,.15);transition:transform .3s}
+  .sticky span{font-family:var(--serif);font-style:italic;text-transform:none;letter-spacing:0;font-size:15px;font-weight:400;color:#DBD4CB}
+  .sticky.hide{transform:translateY(90px)}
+  .top{padding:100px 0 0}
+  .top .grid{flex-direction:column;align-items:flex-start;gap:26px}
+  h1{font-size:50px}
+  h1 i{padding-left:0}
+  .feat{padding:40px 0 0}
+  .feat a{grid-template-columns:1fr;gap:26px}
+  .feat .cover{margin:0 -20px;border-radius:0}
+  .strip{grid-template-columns:repeat(3,1fr)}
+  .feat .t b{font-size:48px}
+  .cat{padding:100px 0 0}
+  .cat h2{font-size:32px}
+  .grid3{grid-template-columns:1fr 1fr;gap:40px 14px}
+  .item:nth-child(3n+2){margin-top:0}
+  .item:nth-child(even){margin-top:60px}
+  .item b{font-size:22px}
+  .item .ln .label{font-size:9.5px}
+  .item small{font-size:12px}
+  .ask{margin-top:100px}
+  .ask .wrap{grid-template-columns:1fr;gap:26px;padding-top:44px;padding-bottom:44px}
+  .ask p{font-size:27px}
+  .ask .btn2{text-align:center}
+}
+@media (prefers-reduced-motion:no-preference){.rv{opacity:0;transition:opacity .6s ease}.rv.in{opacity:1}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="navcard">
+    <a class="logo" href="index.html">ElaraRose</a>
+    <nav class="links">
+      <a href="about.html">About</a><a class="on" href="portfolio.html">Portfolio</a><a href="experience.html">Investment</a><a href="locations/park-city.html">Locations</a><a href="#">Journal</a>
+      <a class="btn" href="inquire.html">Inquire</a>
+    </nav>
+    <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+  </div>
+</header>
+
+<!-- Portfolio: featured story + catalogue -->
+<section class="top">
+  <div class="wrap">
+    <div class="grid">
+      <div><span class="label">Portfolio</span><h1>Love stories,<i>one day at a time.</i></h1></div>
+      <div class="filter" role="group" aria-label="Filter stories">
+        <button class="on" data-f="all">All<sup>10</sup></button><button data-f="wedding">Weddings<sup>6</sup></button><button data-f="elopement">Elopements<sup>4</sup></button>
+      </div>
+    </div>
+    <div class="meta"><span class="label">Each story is one whole day, in order</span><span class="label">Utah &amp; destination</span></div>
+  </div>
+</section>
+
+<section class="feat" data-type="wedding">
+  <div class="wrap">
+    <a href="stories/anna-eric.html">
+      <div>
+        <div class="cover card"><img src="img/A91A8597.jpg" alt="Anna and Eric at the end of the dock" fetchpriority="high"></div>
+        <div class="strip"><span><img src="img/A91A7735.jpg" alt="" loading="lazy"><small>Fr. 7735</small></span><span><img src="img/A91A8388.jpg" alt="" loading="lazy"><small>Fr. 8388</small></span><span><img src="img/A91A7784.jpg" alt="" loading="lazy"><small>Fr. 7784</small></span><span><img src="img/A91A8735.jpg" alt="" loading="lazy"><small>Fr. 8735</small></span><span><img src="img/A91A9181.jpg" alt="" loading="lazy"><small>Fr. 9181</small></span><span><img src="img/A91A9262.jpg" alt="" loading="lazy"><small>Fr. 9262</small></span></div>
+      </div>
+      <div class="t">
+        <span class="no">No. 01 · Latest</span>
+        <b>Anna &amp; Eric</b>
+        <p>A cabin in the pines, vows under the trees and twenty minutes at the water.</p>
+        <dl class="facts"><div><dt>Place</dt><dd>In the pines, by the lake</dd></div><div><dt>Season</dt><dd>Autumn</dd></div><div><dt>The day</dt><dd>Five chapters · 30 frames</dd></div></dl>
+        <span class="ulink">Read their day →</span>
+      </div>
+    </a>
+  </div>
+</section>
+
+<section class="cat">
+  <div class="wrap">
+    <div class="head"><h2>The <span class="it">archive</span></h2><span class="label" id="count">10 stories</span></div>
+    <div class="grid3">
+      <a class="item rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/confetti.jpg" alt="Maya and Sebastian, wedding in Sundance, Utah" loading="lazy" style="object-position:50% 25%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 02</span><span class="label">Wedding</span></div><b>Maya &amp; Sebastian</b><small>Sundance, Utah · Summer</small></a>
+      <a class="item rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/paris.jpg" alt="Elena and Marcus, wedding in Paris, France" loading="lazy" style="object-position:62% 50%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 03</span><span class="label">Wedding</span></div><b>Elena &amp; Marcus</b><small>Paris, France · Spring</small></a>
+      <a class="item rv" href="#" data-type="elopement"><div class="ph card"><img src="stock/fieldwide.jpg" alt="Hannah and Luca, elopement in Antelope Island, Utah" loading="lazy" style="object-position:50% 45%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 04</span><span class="label">Elopement</span></div><b>Hannah &amp; Luca</b><small>Antelope Island, Utah · Autumn</small></a>
+      <a class="item rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/vows.jpg" alt="Sofia and Daniel, wedding in Park City, Utah" loading="lazy" style="object-position:50% 25%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 05</span><span class="label">Wedding</span></div><b>Sofia &amp; Daniel</b><small>Park City, Utah · Summer</small></a>
+      <a class="item rv" href="#" data-type="elopement"><div class="ph card"><img src="stock/cave.jpg" alt="Ava and Leo, elopement in Big Sur, California" loading="lazy" style="object-position:58% 50%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 06</span><span class="label">Elopement</span></div><b>Ava &amp; Leo</b><small>Big Sur, California · Winter</small></a>
+      <a class="item rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/hero.jpg" alt="Isla and Noah, wedding in Salt Lake City, Utah" loading="lazy" style="object-position:50% 30%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 07</span><span class="label">Wedding</span></div><b>Isla &amp; Noah</b><small>Salt Lake City, Utah · Winter</small></a>
+      <a class="item rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/people.jpg" alt="Mia and Jonah, wedding in Tulum, Mexico" loading="lazy" style="object-position:50% 30%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 08</span><span class="label">Wedding</span></div><b>Mia &amp; Jonah</b><small>Tulum, Mexico · Spring</small></a>
+      <a class="item rv" href="#" data-type="elopement"><div class="ph card"><img src="stock/cafe.jpg" alt="Clara and Theo, elopement in Lyon, France" loading="lazy" style="object-position:45% 50%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 09</span><span class="label">Elopement</span></div><b>Clara &amp; Theo</b><small>Lyon, France · Autumn</small></a>
+      <a class="item rv" href="#" data-type="elopement"><div class="ph card"><img src="stock/sunset.jpg" alt="Lena and Sam, elopement in Oregon coast" loading="lazy" style="object-position:44% 50%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 10</span><span class="label">Elopement</span></div><b>Lena &amp; Sam</b><small>Oregon coast · Autumn</small></a>
+    </div>
+  </div>
+</section>
+
+<section class="ask">
+  <div class="wrap">
+    <p>Planning at a venue like one of these? <span class="it">Ask to see a full gallery.</span><small>Every couple who inquires can see a complete wedding from start to finish, not just the highlights.</small></p>
+    <a class="btn2" href="inquire.html">Ask for a full gallery</a>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="grid">
+      <div><p class="sig">Elara Rose</p></div>
+      <div><h4>Explore</h4><ul><li><a href="about.html">About</a></li><li><a href="index.html#index">Portfolio</a></li><li><a href="experience.html">Investment</a></li><li><a href="#">Journal</a></li></ul></div>
+      <div><h4>Offerings</h4><ul><li>Weddings</li><li>Elopements</li><li>Engagements</li><li>Couples</li></ul></div>
+      <div><h4>Where I photograph</h4><ul><li>Salt Lake City</li><li><a href="locations/park-city.html">Park City &amp; Deer Valley</a></li><li>Sundance &amp; Provo</li><li>Moab &amp; Southern Utah</li><li>Destination</li></ul></div>
+    </div>
+    <div class="legal"><span>© Elara Rose 2027 · Demo photos by Gabrielle</span><span>Terms · Privacy</span></div>
+  </div>
+</footer>
+
+<a class="sticky" href="inquire.html" id="sticky">Inquire <span>Now booking 2027 · 2028</span></a>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+// Filter (custom code: one script, reads data-type; without it all stories show)
+const bs=[...document.querySelectorAll('.filter button')],its=[...document.querySelectorAll('.item')],feat=document.querySelector('.feat'),cnt=document.getElementById('count');
+bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;let n=0;
+  its.forEach(i=>{const s=f==='all'||i.dataset.type===f;i.classList.toggle('hide',!s);if(s)n++});
+  const fs=f==='all'||feat.dataset.type===f;feat.style.display=fs?'':'none';if(fs)n++;cnt.textContent=n+(n===1?' story':' stories')}));
+const st=document.getElementById('sticky');new IntersectionObserver(es=>es.forEach(e=>st.classList.toggle('hide',e.isIntersecting)),{threshold:0.1}).observe(document.querySelector('.ask'));
+</script>
+</body>
+</html>
