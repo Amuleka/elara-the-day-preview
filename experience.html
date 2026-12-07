@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F7F5F0;--alt:#EEE7DB;--ink:#3E2C1F;--deep:#362418;--mid:#8C7464;--soft:#AB988F;--pill:#DBD4CB;--rule:#cfc5b8;--sans:'Manrope',system-ui,sans-serif;--serif:'Playfair Display',Georgia,serif}
+:root{--bg:#F7F5F0; --acc:#A47B33; --tint:#EDE4D3; --gold:#F1E7D2;--alt:#EEE7DB;--ink:#3E2C1F;--deep:#362418;--mid:#8C7464;--soft:#AB988F;--pill:#DBD4CB;--rule:#cfc5b8;--sans:'Manrope',system-ui,sans-serif;--serif:'Playfair Display',Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -18,7 +18,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit}
 .it{font-family:var(--serif);font-style:italic;font-weight:400}
 .label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mid)}
-.ulink{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.ulink{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;text-decoration:none;border-bottom:1px solid var(--acc);padding-bottom:4px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 40px}
 .card{border-radius:0;overflow:hidden}
 .cap{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--soft);margin-top:10px}
@@ -53,7 +53,7 @@ h1 i{display:block;padding-left:.6em;white-space:nowrap}
 /* section heads */
 .sec{padding:160px 0 0}
 .shead{display:grid;grid-template-columns:340px 1fr;gap:100px;margin-bottom:60px;align-items:baseline}
-.shead .no{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--soft)}
+.shead .no{font-family:var(--serif);font-style:italic;font-size:22px;color:var(--acc)}
 .shead h2{font-weight:400;font-size:52px;line-height:1.08;letter-spacing:-.03em}
 .shead h2 .it{letter-spacing:-.01em}
 
@@ -77,7 +77,7 @@ h1 i{display:block;padding-left:.6em;white-space:nowrap}
 .lrow p{font-size:16px;color:#5f4a3b;max-width:440px}
 
 /* 03 the collection card (stationery) */
-.coll{background:var(--alt);margin-top:160px;padding:140px 0 150px}
+.coll{background:var(--tint);margin-top:160px;padding:140px 0 150px}
 .coll .shead{margin-bottom:80px}
 .table{display:grid;grid-template-columns:1fr 600px 1fr;gap:50px;align-items:center}
 .table .side{align-self:start;margin-top:40px}
@@ -104,12 +104,12 @@ h1 i{display:block;padding-left:.6em;white-space:nowrap}
 /* 04 what changes the price */
 .factors{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
 .factors div{border-top:1px solid var(--ink);padding-top:22px}
-.factors .n{font-size:11px;letter-spacing:.2em;font-weight:600;color:var(--mid)}
+.factors .n{font-size:11px;letter-spacing:.2em;font-weight:600;color:var(--acc)}
 .factors h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:26px;line-height:1.2;margin:12px 0 10px}
 .factors p{font-size:15px;color:#5f4a3b}
 
 /* kind words */
-.kind{padding:170px 0 0}
+.kind{margin-top:170px;padding:150px 0 140px}
 .kind .grid{display:grid;grid-template-columns:340px 1fr;gap:100px;align-items:center}
 .kind .card{aspect-ratio:4/5}
 .kind .card img{object-position:50% 30%}
@@ -185,7 +185,7 @@ footer a{text-decoration:none}
   .menu li{font-size:14px}
   .also{grid-template-columns:1fr}
   .factors{grid-template-columns:1fr;gap:28px}
-  .kind{padding:100px 0 0}
+  .kind{margin-top:90px;padding:90px 0 90px}
   .kind .grid{grid-template-columns:1fr;gap:30px}
   .kind .card{width:64%}
   .kind blockquote{font-size:27px}
@@ -205,6 +205,15 @@ footer a{text-decoration:none}
   .sticky.hide{transform:translateY(90px)}
 }
 @media (prefers-reduced-motion:no-preference){.rv{opacity:0;transition:opacity .6s ease}.rv.in{opacity:1}}
+
+/* accent + bands (shared with homepage) */
+.sopen{text-align:center;margin-bottom:64px}
+.sopen .label{display:block}
+.sopen .rule{display:block;width:44px;height:1px;background:var(--acc);margin:18px auto 22px}
+.sopen h2{font-weight:400;font-size:48px;line-height:1.1;letter-spacing:-.03em}
+.band-tint{background:var(--tint)}
+.band-gold{background:var(--gold)}
+.arule{display:block;width:44px;height:1px;background:var(--acc);margin:18px 0 22px}
 </style>
 </head>
 <body>
@@ -227,7 +236,7 @@ footer a{text-decoration:none}
       <div>
         <span class="label">The experience &amp; investment</span>
         <h1>How it works,<i>and what it costs.</i></h1>
-        <p class="lead">Everything you need to decide whether we’re a fit, in one place: how I work, the year leading up to your day, what a collection includes, and the questions couples ask most.</p>
+        <p class="lead">Everything you need to decide, <span class="it">in one place.</span></p>
       </div>
       <ol class="contents">
         <li><a href="#approach"><span>01</span><span>The approach</span><span>→</span></a></li>
@@ -241,7 +250,7 @@ footer a{text-decoration:none}
 </section>
 <section class="banner">
   <div class="card"><img src="img/A91A8559.jpg" alt="A couple kissing at the end of a dock on the lake" fetchpriority="high"></div>
-  <p class="cap">Fr. 8559 · Anna &amp; Eric · Autumn</p>
+  <p class="cap">Anna &amp; Eric · Autumn</p>
 </section>
 
 <!-- 01 The approach -->
@@ -249,11 +258,10 @@ footer a{text-decoration:none}
   <div class="wrap">
     <div class="shead"><span class="no">01</span><h2>The <span class="it">approach</span></h2></div>
     <div class="approach">
-      <div><div class="card rv"><img src="img/A91A7748.jpg" alt="A bride on a cabin balcony in her veil" loading="lazy"></div><p class="cap">Fr. 7748 · Getting ready</p></div>
+      <div><div class="card rv"><img src="img/A91A7748.jpg" alt="A bride on a cabin balcony in her veil" loading="lazy"></div><p class="cap">Getting ready</p></div>
       <div class="body">
         <p class="big rv">You’ll be present for your own wedding. That’s the whole point.</p>
-        <p>Most of the day I’m a quiet presence at the edge of the room. I step in when light, timing or a nervous moment needs a little direction, and step back the rest of the time, so the photographs look like your day and not like a photoshoot.</p>
-        <p>I take a small number of weddings each year so every couple gets my full attention, from the first email to the album on your shelf.</p>
+                <p>A quiet presence at the edge of the room. A little direction when the light needs it, <span class="it">then I step back.</span></p>
         <div class="pillars">
           <div><b>Unhurried</b><span>Time built into the plan, so no one is rushed.</span></div>
           <div><b>Honest</b><span>Real moments first, gentle direction when it helps.</span></div>
@@ -269,11 +277,11 @@ footer a{text-decoration:none}
   <div class="wrap">
     <div class="shead"><span class="no">02</span><h2>The year <span class="it">before</span></h2></div>
     <div class="ledger">
-      <div class="lrow rv"><span class="when"><small>12–18 months before</small>The inquiry</span><h3>Tell me about your day</h3><p>Send a note with your date and plans. I reply personally within 24 hours with availability and the full collection guide.</p></div>
-      <div class="lrow rv"><span class="when"><small>Within a week</small>A conversation</span><h3>A call, no pressure</h3><p>We talk about your people, your venue and what matters most. If it feels right, a signed agreement and retainer reserve your date.</p></div>
-      <div class="lrow rv"><span class="when"><small>Six weeks before</small>The plan</span><h3>Timeline and light</h3><p>I help shape the day around the best light: when to do portraits, how long family photos take, where to find a quiet twenty minutes.</p></div>
-      <div class="lrow rv"><span class="when"><small>The day</small>The day</span><h3>Present, not posed</h3><p>Gentle direction when you want it, and room to simply be together when you don’t.</p></div>
-      <div class="lrow rv"><span class="when"><small>Six weeks after</small>The gallery</span><h3>Your full gallery</h3><p>A first look at your favourites within days, then the full gallery, ready to share, print and pass down.</p></div>
+      <div class="lrow rv"><span class="when"><small>12–18 months before</small>The inquiry</span><h3>Tell me about your day</h3><p>A personal reply within 24 hours.</p></div>
+      <div class="lrow rv"><span class="when"><small>Within a week</small>A conversation</span><h3>A call, no pressure</h3><p>Your people, your venue, what matters most.</p></div>
+      <div class="lrow rv"><span class="when"><small>Six weeks before</small>The plan</span><h3>Timeline and light</h3><p>The day shaped around the best light.</p></div>
+      <div class="lrow rv"><span class="when"><small>The day</small>The day</span><h3>Present, not posed</h3><p>Room to simply be together.</p></div>
+      <div class="lrow rv"><span class="when"><small>Six weeks after</small>The gallery</span><h3>Your full gallery</h3><p>Ready to share, print and pass down.</p></div>
     </div>
   </div>
 </section>
@@ -283,7 +291,7 @@ footer a{text-decoration:none}
   <div class="wrap">
     <div class="shead"><span class="no">03</span><h2>The <span class="it">collection</span></h2></div>
     <div class="table">
-      <div class="side"><div class="card"><img src="img/A91A8633.jpg" alt="Hands and wedding rings" loading="lazy"></div><p class="cap">Fr. 8633 · The rings</p></div>
+      <div class="side"><div class="card"><img src="img/A91A8633.jpg" alt="Hands and wedding rings" loading="lazy"></div><p class="cap">The rings</p></div>
       <div>
         <div class="paper rv">
           <div class="in">
@@ -307,7 +315,7 @@ footer a{text-decoration:none}
           <div><b>Engagements</b><span>From $650 · or included with a full-day collection.</span></div>
         </div>
       </div>
-      <div class="side r"><div class="card"><img src="img/A91A9247.jpg" alt="A wedding cake covered in orchids" loading="lazy"></div><p class="cap">Fr. 9247 · The cake</p></div>
+      <div class="side r"><div class="card"><img src="img/A91A9247.jpg" alt="A wedding cake covered in orchids" loading="lazy"></div><p class="cap">The cake</p></div>
     </div>
   </div>
 </section>
@@ -326,7 +334,7 @@ footer a{text-decoration:none}
 </section>
 
 <!-- Kind words + press -->
-<section class="kind">
+<section class="kind band-gold">
   <div class="wrap">
     <div class="grid">
       <div><div class="card rv"><img src="img/A91A7776.jpg" alt="A bride with two guests in the forest" loading="lazy"></div></div>
@@ -362,9 +370,9 @@ footer a{text-decoration:none}
 <section class="close" id="end">
   <span class="label">Now booking 2027 · 2028</span>
   <h2>Ready when <span class="it">you are.</span></h2>
-  <p>Tell me your date and a little about your plans. You’ll hear back from me personally within 24 hours.</p>
+  <p>A personal reply within 24 hours.</p>
   <a class="go" href="inquire.html">Begin your inquiry</a>
-  <p class="meta">Every letter is read, and answered, by me.</p>
+  
 </section>
 
 <footer>

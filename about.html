@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F7F5F0;--alt:#EEE7DB;--ink:#3E2C1F;--deep:#362418;--mid:#8C7464;--soft:#AB988F;--pill:#DBD4CB;--rule:#cfc5b8;--sans:'Manrope',system-ui,sans-serif;--serif:'Playfair Display',Georgia,serif}
+:root{--bg:#F7F5F0; --acc:#A47B33; --tint:#EDE4D3; --gold:#F1E7D2;--alt:#EEE7DB;--ink:#3E2C1F;--deep:#362418;--mid:#8C7464;--soft:#AB988F;--pill:#DBD4CB;--rule:#cfc5b8;--sans:'Manrope',system-ui,sans-serif;--serif:'Playfair Display',Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -18,7 +18,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit}
 .it{font-family:var(--serif);font-style:italic;font-weight:400}
 .label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mid)}
-.ulink{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.ulink{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;text-decoration:none;border-bottom:1px solid var(--acc);padding-bottom:4px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 40px}
 .card{border-radius:0;overflow:hidden}
 .cap{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--soft);margin-top:10px}
@@ -56,7 +56,7 @@ h1 i{display:block;font-size:.5em;line-height:1.15;letter-spacing:-.01em;color:v
 .qa{max-width:720px;margin:0 auto}
 .qa .q{display:grid;grid-template-columns:56px 1fr;gap:0;margin-top:64px}
 .qa .q:first-child{margin-top:0}
-.qa .q span{font-size:11px;letter-spacing:.18em;font-weight:600;color:var(--mid);padding-top:12px}
+.qa .q span{font-size:11px;letter-spacing:.18em;font-weight:600;color:var(--acc);padding-top:12px}
 .qa .q h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:30px;line-height:1.25}
 .qa .a{padding-left:56px;margin-top:18px}
 .qa .a p{font-size:18px;line-height:1.7;color:#4a3627}
@@ -68,7 +68,7 @@ h1 i{display:block;font-size:.5em;line-height:1.15;letter-spacing:-.01em;color:v
 .pull.flip .card{order:2}
 
 /* planner word + press */
-.planner{margin-top:170px;background:var(--alt);padding:130px 0}
+.planner{margin-top:170px;background:var(--tint);padding:130px 0}
 .planner blockquote{font-family:var(--serif);font-weight:400;font-size:30px;line-height:1.45;max-width:900px;margin:22px auto 0;text-align:center;letter-spacing:-.01em}
 .planner blockquote .it{font-size:31px}
 .planner .who{text-align:center;margin-top:28px}
@@ -89,7 +89,7 @@ h1 i{display:block;font-size:.5em;line-height:1.15;letter-spacing:-.01em;color:v
 .places a:hover span{transform:translateX(4px)}
 
 /* sign-off letter */
-.sign{padding:170px 0 30px;text-align:center}
+.sign{margin-top:150px;padding:150px 0 150px;text-align:center}
 .sign p{font-size:24px;line-height:1.5;max-width:620px;margin:0 auto;letter-spacing:-.01em}
 .sign .sig2{font-family:var(--serif);font-style:italic;font-size:56px;margin:30px auto 36px;color:var(--ink)}
 .sign .go{display:inline-block;background:var(--ink);color:var(--bg);text-decoration:none;border-radius:0;padding:15px 26px;font-weight:600;font-size:14px}
@@ -141,7 +141,7 @@ footer a{text-decoration:none}
   .places small{grid-column:1;grid-row:2}
   .places a span{grid-row:1/3;grid-column:2;align-self:center}
   .places b{font-size:25px}
-  .sign{padding:100px 0 20px}
+  .sign{margin-top:90px;padding:90px 0 100px}
   .sign p{font-size:19px}
   .sign .sig2{font-size:44px}
   footer{padding:70px 0 110px}
@@ -154,6 +154,15 @@ footer a{text-decoration:none}
   .sticky.hide{transform:translateY(90px)}
 }
 @media (prefers-reduced-motion:no-preference){.rv{opacity:0;transition:opacity .6s ease}.rv.in{opacity:1}}
+
+/* accent + bands (shared with homepage) */
+.sopen{text-align:center;margin-bottom:64px}
+.sopen .label{display:block}
+.sopen .rule{display:block;width:44px;height:1px;background:var(--acc);margin:18px auto 22px}
+.sopen h2{font-weight:400;font-size:48px;line-height:1.1;letter-spacing:-.03em}
+.band-tint{background:var(--tint)}
+.band-gold{background:var(--gold)}
+.arule{display:block;width:44px;height:1px;background:var(--acc);margin:18px 0 22px}
 </style>
 </head>
 <body>
@@ -177,13 +186,11 @@ footer a{text-decoration:none}
       <div class="portrait"><div class="card"><img src="stock/rose.jpg" alt="Rose, wedding photographer, holding her camera in the forest" fetchpriority="high"></div><p class="cap">Rose · Photographed in the Wasatch</p></div>
       <div class="txt">
         <h1>Rose<i>Wedding photographer, Salt Lake City</i></h1>
-        <p class="stand">I photograph a small number of weddings each year, in Utah and wherever couples take me. <span class="it">Quietly, honestly, and with room for the moments no one planned.</span></p>
+        <p class="stand">A small number of weddings each year, <span class="it">in Utah and wherever you are.</span></p>
         <dl class="file">
           <div><dt>Based in</dt><dd>Salt Lake City, Utah</dd></div>
           <div><dt>Weddings since</dt><dd>2016</dd></div>
           <div><dt>Each year</dt><dd>22 weddings, never more</dd></div>
-          <div><dt>Shoots on</dt><dd>Digital, with a little 35mm film</dd></div>
-          <div><dt>Travels</dt><dd>Anywhere, travel quoted at cost</dd></div>
           <div><dt>Published in</dt><dd class="ph">Publication · Publication</dd></div>
         </dl>
       </div>
@@ -194,17 +201,17 @@ footer a{text-decoration:none}
 <!-- The interview -->
 <section class="interview" id="interview">
   <div class="wrap">
-    <div class="ihead"><span class="label">Seven questions</span><h2>The <span class="it">interview</span></h2></div>
+    <div class="ihead"><span class="label">Four questions</span><span class="arule" style="margin:18px auto 22px"></span><h2>The <span class="it">interview</span></h2></div>
 
     <div class="qa">
       <div class="q"><span>01</span><h3>How did you start photographing weddings?</h3></div>
-      <div class="a"><p>A friend asked me to photograph hers because she couldn’t afford anyone else. I spent the whole day terrified, and by the end of it I knew this was what I wanted to do. A decade later, I still get the same feeling before every ceremony.</p></div>
+      <div class="a"><p>A friend asked me to photograph hers. I was terrified all day, and by the end <span class="it">I knew.</span></p></div>
 
       <div class="q"><span>02</span><h3>What are you looking for on a wedding day?</h3></div>
-      <div class="a"><p>The in-between. The minute before the doors open, the look across the table during the toasts, your dad pretending he isn’t crying. The big moments matter, but the small ones are what you’ll go back to.</p></div>
+      <div class="a"><p>The in-between. Your dad pretending he isn’t crying. <span class="it">The small moments you’ll go back to.</span></p></div>
 
       <div class="q"><span>03</span><h3>How much will you direct us?</h3></div>
-      <div class="a"><p>As much as you want, and no more. Most couples like a little help with portraits: where to stand, where the light is best. The rest of the day, I step back and let it happen.</p></div>
+      <div class="a"><p>As much as you want, and no more. A little help with portraits, then <span class="it">I step back.</span></p></div>
     </div>
 
     <div class="pull rv">
@@ -213,24 +220,9 @@ footer a{text-decoration:none}
     </div>
 
     <div class="qa">
-      <div class="q"><span>04</span><h3>What’s the moment couples don’t expect to love?</h3></div>
-      <div class="a"><p>Getting ready. It feels like the boring part, but it’s often the most honest hour of the day: the people closest to you, in a small room, before anything has started.</p></div>
 
-      <div class="q"><span>05</span><h3>Who will be with us on the day?</h3></div>
-      <div class="a"><p>Me, from the first email to the last image, plus a second photographer I trust for every full-day wedding. I edit every photograph myself.</p></div>
-
-      <div class="q"><span>06</span><h3>What happens if it rains?</h3></div>
-      <div class="a"><p>We find the window, the porch, the umbrella. Some of my favourite photographs were taken in weather couples were worried about. I always scout a dry backup the week before.</p></div>
-    </div>
-
-    <div class="pull flip rv">
-      <div class="card"><img src="img/A91A7345.jpg" alt="A bride doing her hair in a mirror while getting ready" loading="lazy" style="object-position:50% 30%"></div>
-      <blockquote>“Getting ready is often the most honest hour of the day.”<small>Rose · on the morning</small></blockquote>
-    </div>
-
-    <div class="qa">
-      <div class="q"><span>07</span><h3>And when you’re not at a wedding?</h3></div>
-      <div class="a"><p>Up a canyon with my dog, at the farmers market on Saturday mornings in the off-season, or printing film at my kitchen table. I take the winter months slower, which is when I design every album by hand.</p></div>
+      <div class="q"><span>04</span><h3>Who will be with us on the day?</h3></div>
+      <div class="a"><p>Me, from the first email to the last image, plus a second photographer I trust. <span class="it">I edit every frame myself.</span></p></div>
     </div>
   </div>
 </section>
@@ -239,7 +231,7 @@ footer a{text-decoration:none}
 <section class="planner">
   <div class="wrap">
     <span class="label lbl">From the planners</span>
-    <blockquote class="rv">“I’ve worked beside Rose at more weddings than I can count. She is <span class="it">calm, invisible and somehow everywhere at once,</span> and every couple I send her way comes back to thank me.”</blockquote>
+    <blockquote class="rv">“Rose is <span class="it">calm, invisible and somehow everywhere at once.</span> Every couple I send her comes back to thank me.”</blockquote>
     <p class="label who">Wedding planner · Park City</p>
     <div class="press"><span>Publication</span><span>Publication</span><span>Publication</span><span>Publication</span></div>
   </div>
@@ -249,22 +241,22 @@ footer a{text-decoration:none}
 <section class="where" id="where">
   <div class="wrap">
     <div class="grid">
-      <div><span class="label">Where I photograph</span><h2>Utah, <span class="it">and anywhere</span></h2><p class="sub">Most of my weddings are an hour or two from home. The rest are wherever you are.</p></div>
+      <div><span class="label">Where I photograph</span><h2>Utah, <span class="it">and anywhere</span></h2></div>
       <ul class="places">
-        <li><a href="#"><b>Salt Lake City</b><small>Downtown, the canyons, the valley</small><span>→</span></a></li>
-        <li><a href="locations/park-city.html"><b>Park City &amp; Deer Valley</b><small>Mountain resorts and private homes</small><span>→</span></a></li>
-        <li><a href="#"><b>Sundance &amp; Provo</b><small>Aspen groves and the river</small><span>→</span></a></li>
-        <li><a href="#"><b>Moab &amp; Southern Utah</b><small>Red rock elopements</small><span>→</span></a></li>
-        <li><a href="#"><b>Destination</b><small>Anywhere in the world</small><span>→</span></a></li>
+        <li><a href="#"><b>Salt Lake City</b><span>→</span></a></li>
+        <li><a href="locations/park-city.html"><b>Park City &amp; Deer Valley</b><span>→</span></a></li>
+        <li><a href="#"><b>Sundance &amp; Provo</b><span>→</span></a></li>
+        <li><a href="#"><b>Moab &amp; Southern Utah</b><span>→</span></a></li>
+        <li><a href="#"><b>Destination</b><span>→</span></a></li>
       </ul>
     </div>
   </div>
 </section>
 
 <!-- Sign-off -->
-<section class="sign" id="end">
+<section class="sign band-gold" id="end">
   <div class="wrap">
-    <p>If something here felt like you, I’d love to hear about your day: the date, the place, and the people you can’t imagine it without.</p>
+    <p>Tell me about your day, <span class="it">and the people you can’t imagine it without.</span></p>
     <p class="sig2">— Rose</p>
     <a class="go" href="inquire.html">Begin your inquiry</a>
     <span class="meta">Personal reply within 24 hours · Now booking 2027 · 2028</span>

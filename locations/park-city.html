@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F7F5F0;--alt:#EEE7DB;--ink:#3E2C1F;--deep:#362418;--mid:#8C7464;--soft:#AB988F;--pill:#DBD4CB;--rule:#cfc5b8;--sans:'Manrope',system-ui,sans-serif;--serif:'Playfair Display',Georgia,serif}
+:root{--bg:#F7F5F0; --acc:#A47B33; --tint:#EDE4D3; --gold:#F1E7D2;--alt:#EEE7DB;--ink:#3E2C1F;--deep:#362418;--mid:#8C7464;--soft:#AB988F;--pill:#DBD4CB;--rule:#cfc5b8;--sans:'Manrope',system-ui,sans-serif;--serif:'Playfair Display',Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -18,7 +18,7 @@ img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit}
 .it{font-family:var(--serif);font-style:italic;font-weight:400}
 .label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mid)}
-.ulink{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.ulink{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;text-decoration:none;border-bottom:1px solid var(--acc);padding-bottom:4px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 40px}
 .card{border-radius:0;overflow:hidden}
 .cap{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--soft);margin-top:10px}
@@ -62,12 +62,12 @@ h1 i{display:block;font-size:.42em;letter-spacing:-.005em;color:var(--mid);margi
 .season{margin-top:76px}
 .season .when{display:flex;align-items:baseline;gap:14px}
 .season h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:52px;line-height:1}
-.season .when .label{color:var(--soft)}
+.season .when .label{color:var(--acc)}
 .season p{font-size:17px;line-height:1.7;color:#4a3627;margin-top:16px;max-width:440px}
 .season .sun{display:block;font-family:var(--serif);font-style:italic;font-size:18px;color:var(--mid);margin-top:12px}
 
 /* venues: an index set in type, centred */
-.venues{padding:170px 0 0;text-align:center}
+.venues{margin-top:170px;padding:150px 0;text-align:center;background:var(--tint)}
 .venues h2{font-weight:400;font-size:56px;line-height:1.08;letter-spacing:-.03em;margin-top:16px}
 .vnames{list-style:none;margin:60px auto 0;max-width:1000px;display:flex;flex-wrap:wrap;justify-content:center;gap:30px 0}
 .vnames li{padding:0 34px;position:relative}
@@ -93,12 +93,12 @@ h1 i{display:block;font-size:.42em;letter-spacing:-.005em;color:var(--mid);margi
 .know .col{max-width:660px;margin:0 auto}
 .know h2{font-weight:400;font-size:56px;line-height:1.08;letter-spacing:-.03em;margin-top:16px;text-align:center}
 .tip{margin-top:64px;padding-top:30px;border-top:1px solid var(--rule)}
-.tip span{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--soft)}
+.tip span{font-family:var(--serif);font-style:italic;font-size:20px;color:var(--acc)}
 .tip h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:34px;line-height:1.2;margin:6px 0 14px}
 .tip p{font-size:17px;line-height:1.7;color:#4a3627}
 
 /* getting here: centred prose */
-.getting{margin-top:170px;background:var(--alt);padding:120px 0;text-align:center}
+.getting{margin-top:170px;background:var(--tint);padding:120px 0;text-align:center}
 .getting h2{font-family:var(--serif);font-weight:400;font-size:44px;margin-top:14px}
 .getting p{font-size:17px;line-height:1.75;max-width:620px;margin:24px auto 0;color:#4a3627}
 
@@ -147,7 +147,7 @@ footer a{text-decoration:none}
   .light h2{font-size:38px}
   .season{margin-top:48px}
   .season h3{font-size:40px}
-  .venues{padding:100px 0 0}
+  .venues{margin-top:90px;padding:90px 0}
   .venues h2{font-size:38px}
   .vnames{flex-direction:column;gap:22px}
   .vnames li{padding:0}
@@ -167,6 +167,15 @@ footer a{text-decoration:none}
   .close .else{flex-direction:column;gap:10px;margin-top:60px}
 }
 @media (prefers-reduced-motion:no-preference){.rv{opacity:0;transition:opacity .6s ease}.rv.in{opacity:1}}
+
+/* accent + bands (shared with homepage) */
+.sopen{text-align:center;margin-bottom:64px}
+.sopen .label{display:block}
+.sopen .rule{display:block;width:44px;height:1px;background:var(--acc);margin:18px auto 22px}
+.sopen h2{font-weight:400;font-size:48px;line-height:1.1;letter-spacing:-.03em}
+.band-tint{background:var(--tint)}
+.band-gold{background:var(--gold)}
+.arule{display:block;width:44px;height:1px;background:var(--acc);margin:18px 0 22px}
 </style>
 </head>
 <body>
@@ -187,27 +196,27 @@ footer a{text-decoration:none}
   <div class="wrap">
     <span class="label">Where I photograph · Park City &amp; Deer Valley, Utah</span>
     <h1>Park City<i>A guide to marrying in the mountains</i></h1>
-    <p class="lede">Mountain light is fast, clean and generous. Plan around it, and Park City does half the work for you. This is what I tell every couple on our first call.</p>
+    <p class="lede">Mountain light is fast and generous. <span class="it">Plan around it.</span></p>
     <p class="facts">Seven thousand feet up, about forty minutes from Salt Lake City’s airport. At its best from June to October, and again in January, under snow.</p>
   </div>
   <div class="prints rv">
-    <figure class="a"><img src="../img/A91A7748.jpg" alt="A bride on a cabin balcony among pines" loading="lazy" style="object-position:50% 30%"><figcaption>Fr. 7748</figcaption></figure>
-    <figure class="b"><img src="../img/A91A8467.jpg" alt="A first kiss under the trees" loading="lazy" style="object-position:50% 25%"><figcaption>Fr. 8467</figcaption></figure>
-    <figure class="c"><img src="../img/A91A8559.jpg" alt="A couple on a dock at the water" loading="lazy"><figcaption>Fr. 8559</figcaption></figure>
-    <figure class="d"><img src="../img/A91A7471.jpg" alt="Groomsmen walking a forest road" loading="lazy"><figcaption>Fr. 7471</figcaption></figure>
+    <figure class="a"><img src="../img/A91A7748.jpg" alt="A bride on a cabin balcony among pines" loading="lazy" style="object-position:50% 30%"></figure>
+    <figure class="b"><img src="../img/A91A8467.jpg" alt="A first kiss under the trees" loading="lazy" style="object-position:50% 25%"></figure>
+    <figure class="c"><img src="../img/A91A8559.jpg" alt="A couple on a dock at the water" loading="lazy"></figure>
+    <figure class="d"><img src="../img/A91A7471.jpg" alt="Groomsmen walking a forest road" loading="lazy"></figure>
   </div>
 </section>
 
 <section class="light" id="seasons">
-  <div class="pin"><img src="../img/A91A8735.jpg" alt="A couple at the water as the light goes gold" loading="lazy"><p class="cap">Golden hour · Fr. 8735</p></div>
+  <div class="pin"><img src="../img/A91A8735.jpg" alt="A couple at the water as the light goes gold" loading="lazy"><p class="cap">Golden hour</p></div>
   <div class="txt">
     <span class="label">The light, by season</span>
     <h2>When to <span class="it">marry here</span></h2>
-    <p class="intro">Golden hour starts about an hour before sunset. I build every timeline around it, so here is roughly when it falls.</p>
-    <div class="season rv"><div class="when"><h3>Summer</h3><span class="label">June – August</span></div><p>Long evenings and wildflowers, and the most booked months of the year. Afternoon thunderstorms are common in July and August, so plan a ceremony after five and keep a covered backup.</p><span class="sun">Sunset around nine</span></div>
-    <div class="season rv"><div class="when"><h3>Autumn</h3><span class="label">September – October</span></div><p>My favourite. The aspens turn gold from late September, the mornings are crisp and the light is soft all afternoon. These weekends go first.</p><span class="sun">Sunset around seven</span></div>
-    <div class="season rv"><div class="when"><h3>Winter</h3><span class="label">December – February</span></div><p>Snow, fireplaces and an early golden hour. Ski season fills the resorts, so venues book well ahead. We take portraits before the ceremony.</p><span class="sun">Sunset around five</span></div>
-    <div class="season rv"><div class="when"><h3>Spring</h3><span class="label">March – May</span></div><p>Quiet, green valleys and the gentlest rates, with snow lingering on the upper mountain into May. Bring a warm layer for portraits.</p><span class="sun">Sunset around a quarter to eight</span></div>
+    <p class="intro">Golden hour starts about an hour before sunset.</p>
+    <div class="season rv"><div class="when"><h3>Summer</h3><span class="label">June – August</span></div><p>Long evenings and wildflowers. Plan the ceremony after five; July storms pass quickly.</p><span class="sun">Sunset around nine</span></div>
+    <div class="season rv"><div class="when"><h3>Autumn</h3><span class="label">September – October</span></div><p>Aspens turn gold in late September. These weekends go first.</p><span class="sun">Sunset around seven</span></div>
+    <div class="season rv"><div class="when"><h3>Winter</h3><span class="label">December – February</span></div><p>Snow, fireplaces, portraits before the ceremony.</p><span class="sun">Sunset around five</span></div>
+    <div class="season rv"><div class="when"><h3>Spring</h3><span class="label">March – May</span></div><p>Green valleys, quiet resorts, gentler rates.</p><span class="sun">Sunset around a quarter to eight</span></div>
   </div>
 </section>
 
@@ -234,7 +243,7 @@ footer a{text-decoration:none}
       <div class="small card rv"><img src="../img/A91A8746.jpg" alt="A bride turning in her dress by the water" loading="lazy"></div>
     </div>
     <div class="t">
-      <div><span class="label">A Park City wedding · Summer</span><b>Sofia <i>&amp;</i> Daniel</b><p>A ceremony in an aspen grove, a long table under the trees, and a quiet twenty minutes on the ridge before dinner.</p><a class="ulink" href="#">Read their day →</a></div>
+      <div><span class="label">A Park City wedding · Summer</span><b>Sofia <i>&amp;</i> Daniel</b><p>An aspen grove, a long table, <span class="it">twenty minutes on the ridge.</span></p><a class="ulink" href="#">Read their day →</a></div>
       <blockquote>“She knew exactly where the light would be, and it was. We never had to think about it.”</blockquote>
     </div>
   </div>
@@ -245,18 +254,18 @@ footer a{text-decoration:none}
     <div class="col">
       <span class="label" style="display:block;text-align:center">From many mountain weddings</span>
       <h2>Three things <span class="it">to know</span></h2>
-      <div class="tip rv"><span>i.</span><h3>The altitude is real.</h3><p>Guests from sea level feel it. Water on every table, shade for the ceremony, and shorter walks for grandparents.</p></div>
-      <div class="tip rv"><span>ii.</span><h3>The sun leaves early in the valleys.</h3><p>Behind the ridge, the light can go well before the official sunset. I visit your venue at the same hour the week before.</p></div>
-      <div class="tip rv"><span>iii.</span><h3>Book the season, not just the date.</h3><p>Autumn and ski-season weekends fill a year ahead. A Friday, or an early June date, opens doors.</p></div>
+      <div class="tip rv"><span>i.</span><h3>The altitude is real.</h3><p>Water on every table, shade for the ceremony.</p></div>
+      <div class="tip rv"><span>ii.</span><h3>The sun leaves early in the valleys.</h3><p>I visit your venue at the same hour the week before.</p></div>
+      <div class="tip rv"><span>iii.</span><h3>Book the season, not just the date.</h3><p>Autumn and ski weekends fill a year ahead.</p></div>
     </div>
   </div>
 </section>
 
-<section class="getting">
+<section class="getting band-gold">
   <div class="wrap">
-    <span class="label">Getting here</span>
+    <span class="label">Getting here</span><span class="arule" style="margin:18px auto 22px"></span>
     <h2>Forty minutes <span class="it">from the airport</span></h2>
-    <p>Salt Lake City International is about forty minutes from Park City by car, east on I-80 through Parleys Canyon. Most guests rent a car or book a shuttle; in winter, allow extra time for snow on the canyon.</p>
+    <p>Salt Lake City International, then east on I-80 through Parleys Canyon. <span class="it">Allow extra time in winter.</span></p>
   </div>
 </section>
 
@@ -264,7 +273,7 @@ footer a{text-decoration:none}
   <div class="wrap">
     <span class="label">Now booking 2027 · 2028</span>
     <h2>Getting married <span class="it">in Park City?</span></h2>
-    <p>Tell me your date and venue. I’ll reply within 24 hours with availability, and what the light will be doing that day.</p>
+    <p>Tell me your date and venue. <span class="it">I’ll tell you what the light will be doing.</span></p>
     <a class="go" href="../inquire.html">Begin your inquiry</a>
     <div class="else"><a href="#">Salt Lake City</a><a href="#">Sundance &amp; Provo</a><a href="#">Moab &amp; Southern Utah</a><a href="#">Destination</a></div>
   </div>
