@@ -10,7 +10,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#F3F0E9;--alt:#EEE7DB;--ink:#503A29;--deep:#362418;--mid:#8C7464;--soft:#AB988F;--pill:#DBD4CB;--rule:#cfc5b8;--sans:'Manrope',system-ui,sans-serif;--serif:'Playfair Display',Georgia,serif}
+:root{--bg:#F7F5F0;--alt:#EEE7DB;--ink:#3E2C1F;--deep:#362418;--mid:#8C7464;--soft:#AB988F;--pill:#DBD4CB;--rule:#cfc5b8;--sans:'Manrope',system-ui,sans-serif;--serif:'Playfair Display',Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
@@ -20,16 +20,17 @@ a{color:inherit}
 .label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mid)}
 .ulink{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
 .wrap{max-width:1200px;margin:0 auto;padding:0 40px}
-.card{border-radius:16px;overflow:hidden}
+.card{border-radius:0;overflow:hidden}
 .cap{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--soft);margin-top:10px}
 
 /* nav (Elara original) */
-.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--bg);height:20px}
-.navcard{position:absolute;left:50%;transform:translateX(-50%);top:0;width:1040px;max-width:calc(100% - 80px);height:48px;background:var(--bg);border-radius:0 0 14px 14px;display:flex;align-items:center;justify-content:space-between;padding:0 10px 0 22px}
-.logo{font-family:var(--serif);font-style:italic;font-size:22px;text-decoration:none;color:var(--ink)}
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--bg);height:72px;border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.scrolled{border-bottom-color:var(--rule)}
+.navcard{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.logo{font-family:var(--sans);font-weight:300;font-size:15px;letter-spacing:.42em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
 .links{display:flex;align-items:center;gap:26px;font-size:14px}
 .links a{text-decoration:none}.links a.on{border-bottom:1px solid var(--ink)}
-.btn{background:var(--ink);color:var(--bg)!important;border-radius:4px;padding:8px 14px;font-weight:600;font-size:14px;text-decoration:none}
+.btn{color:var(--ink)!important;border-bottom:1px solid var(--ink);padding:0 0 3px;font-weight:600;text-decoration:none}
 .burger{display:none}
 
 /* title page: heading + contents */
@@ -83,7 +84,7 @@ h1 i{display:block;padding-left:.6em;white-space:nowrap}
 .table .side .card{aspect-ratio:2/3}
 .table .side.r{align-self:end;margin-bottom:110px}
 .table .side.r .card{aspect-ratio:4/5}
-.paper{background:#FBF9F4;padding:14px;box-shadow:0 30px 60px -30px rgba(54,36,24,.28)}
+.paper{background:#FBF9F4;padding:14px}
 .paper .in{border:1px solid var(--rule);outline:1px solid var(--rule);outline-offset:-7px;padding:62px 58px 52px;text-align:center}
 .paper .kick{font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;font-weight:600;color:var(--mid)}
 .paper h3{font-family:var(--serif);font-style:italic;font-weight:400;font-size:44px;line-height:1.1;margin:16px 0 8px}
@@ -128,11 +129,11 @@ h1 i{display:block;padding-left:.6em;white-space:nowrap}
 .qwrap{display:grid;grid-template-columns:340px 1fr;gap:100px}
 
 /* close */
-.close{margin:170px 20px 0;background:var(--ink);color:var(--bg);border-radius:16px;padding:120px 40px;text-align:center}
+.close{margin:170px 20px 0;background:var(--ink);color:var(--bg);border-radius:0;padding:120px 40px;text-align:center}
 .close .label{color:var(--soft)}
 .close h2{font-weight:400;font-size:64px;line-height:1.05;letter-spacing:-.03em;margin:22px 0 22px}
 .close p{color:#e6ddd3;max-width:520px;margin:0 auto 36px}
-.close .go{display:inline-block;background:var(--bg);color:var(--ink);text-decoration:none;border-radius:4px;padding:15px 26px;font-weight:600;font-size:14px}
+.close .go{display:inline-block;background:var(--bg);color:var(--ink);text-decoration:none;border-radius:0;padding:15px 26px;font-weight:600;font-size:14px}
 .close .meta{margin-top:26px;font-family:var(--serif);font-style:italic;color:var(--pill)}
 
 footer{padding:90px 0 40px}
@@ -153,7 +154,7 @@ footer a{text-decoration:none}
   .wrap{padding:0 20px}
   .nav{height:64px}
   .navcard{width:100%;max-width:100%;height:64px;border-radius:0;padding:0 20px}
-  .links{display:none}.logo{font-size:20px}
+  .links{display:none}.logo{font-size:13px;letter-spacing:.34em}
   .burger{display:block;width:22px;height:14px;position:relative;border:0;background:none}
   .burger i{position:absolute;left:0;right:0;height:1.5px;background:var(--ink)}
   .burger i:nth-child(1){top:0}.burger i:nth-child(2){top:6px}.burger i:nth-child(3){top:12px}
@@ -199,7 +200,7 @@ footer a{text-decoration:none}
   footer .grid>div:first-child{grid-column:1/-1}
   .sig{font-size:48px}
   .legal{flex-direction:column;gap:6px;margin-top:40px}
-  .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--ink);color:var(--bg);border-radius:10px;height:52px;align-items:center;justify-content:space-between;padding:0 20px;text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;border:1px solid rgba(243,240,233,.15);transition:transform .3s}
+  .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--ink);color:var(--bg);border-radius:0;height:52px;align-items:center;justify-content:space-between;padding:0 20px;text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;border:1px solid rgba(243,240,233,.15);transition:transform .3s}
   .sticky span{font-family:var(--serif);font-style:italic;text-transform:none;letter-spacing:0;font-size:15px;font-weight:400;color:#DBD4CB}
   .sticky.hide{transform:translateY(90px)}
 }
@@ -210,7 +211,7 @@ footer a{text-decoration:none}
 
 <header class="nav">
   <div class="navcard">
-    <a class="logo" href="index.html">ElaraRose</a>
+    <a class="logo" href="index.html">Elara Rose</a>
     <nav class="links">
       <a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a class="on" href="experience.html">Investment</a><a href="locations/park-city.html">Locations</a><a href="#">Journal</a>
       <a class="btn" href="inquire.html">Inquire</a>
@@ -388,5 +389,6 @@ const seen=new Set();
 new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));st.classList.toggle('hide',seen.size>0)},{threshold:0.1}).observe(document.getElementById('top'));
 new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));st.classList.toggle('hide',seen.size>0)},{threshold:0.1}).observe(document.getElementById('end'));
 </script>
+<script>(()=>{const n=document.querySelector('.nav');addEventListener('scroll',()=>n.classList.toggle('scrolled',scrollY>10),{passive:true})})()</script>
 </body>
 </html>
