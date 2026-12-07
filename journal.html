@@ -189,6 +189,7 @@ html[data-c=olive]{--bg:#F3F1EA;--tint:#E4E1D1;--gold:#E8DEC4;--alt:#EBE8DD;--in
 .cw button[data-c=cocoa]{background:#5a3e2b}.cw button[data-c=olive]{background:#5c6146}
 .cw button[aria-pressed=true]{outline:1px solid #C9A15A;outline-offset:3px}
 /* /v4-shared */
+/* v6-shared */:root{--acct:#7A5B27}html[data-c=olive]{--acct:#736025}.band-moss{--acct:#E3C68C}.band-mist{--acct:#4a3627}.bdrop{--acct:#E3C68C}/* /v6-shared */
 picture.pc{display:contents}
 </style>
 </head>
@@ -218,12 +219,12 @@ picture.pc{display:contents}
       <div><span class="label">Notes from the work</span><h1>Journal</h1></div>
       <p class="dek">On light, planning, and the days I have been lucky enough to&nbsp;photograph.</p>
     </div>
-    <div class="j-cats" role="tablist" aria-label="Filter notes">
-      <button class="on" data-f="all">All</button><button data-f="planning">Planning</button><button data-f="love">Love stories</button><button data-f="places">Places</button><button data-f="camera">Behind the camera</button>
+    <div class="j-cats" role="group" aria-label="Filter notes">
+      <button class="on" data-f="all" aria-pressed="true">All</button><button data-f="planning" aria-pressed="false">Planning</button><button data-f="love" aria-pressed="false">Love stories</button><button data-f="places" aria-pressed="false">Places</button><button data-f="camera" aria-pressed="false">Behind the camera</button>
     </div>
 
     <a class="j-lead rv" href="journal/golden-hour.html" data-cat="planning">
-      <div class="ph"><picture class="pc"><source type="image/avif" srcset="r/A91A8555-480.avif 480w, r/A91A8555-800.avif 800w, r/A91A8555-1200.avif 1200w" sizes="(max-width:820px) 91vw, 43vw"><source type="image/webp" srcset="r/A91A8555-480.webp 480w, r/A91A8555-800.webp 800w, r/A91A8555-1200.webp 1200w" sizes="(max-width:820px) 91vw, 43vw"><img src="img/A91A8555.jpg" alt="A couple on a dock over still water in soft evening light" style="object-position:50% 50%"></picture></div>
+      <div class="ph"><picture class="pc"><source type="image/avif" srcset="r/A91A8555-480.avif 480w, r/A91A8555-800.avif 800w, r/A91A8555-1200.avif 1200w" sizes="(max-width:820px) 91vw, 43vw"><source type="image/webp" srcset="r/A91A8555-480.webp 480w, r/A91A8555-800.webp 800w, r/A91A8555-1200.webp 1200w" sizes="(max-width:820px) 91vw, 43vw"><img fetchpriority="high" src="img/A91A8555.jpg" alt="A couple on a dock over still water in soft evening light" style="object-position:50% 50%"></picture></div>
       <div>
         <span class="label">Planning · 6 min read</span>
         <h2>How to plan your day around <i>golden&nbsp;hour</i></h2>
@@ -311,7 +312,7 @@ const st=document.getElementById('sticky'),seen=new Set();
 const ob=new IntersectionObserver(es=>{es.forEach(e=>e.isIntersecting?seen.add(e.target):seen.delete(e.target));st.classList.toggle('hide',seen.size>0)},{threshold:0.1});
 ['top','end'].forEach(id=>{const el=document.getElementById(id);if(el)ob.observe(el)});
 const fb=document.querySelectorAll('.j-cats button'),items=document.querySelectorAll('.j-lead,.j-row');
-fb.forEach(b=>b.addEventListener('click',()=>{fb.forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;items.forEach(it=>it.classList.toggle('hide',f!=='all'&&it.dataset.cat!==f))}));
+fb.forEach(b=>b.addEventListener('click',()=>{fb.forEach(x=>{x.classList.toggle('on',x===b);x.setAttribute('aria-pressed',String(x===b))});const f=b.dataset.f;items.forEach(it=>it.classList.toggle('hide',f!=='all'&&it.dataset.cat!==f))}));
 </script>
 <script>(()=>{const n=document.querySelector('.nav');addEventListener('scroll',()=>n.classList.toggle('scrolled',scrollY>10),{passive:true})})()</script>
 <script>(()=>{const m=document.getElementById('mm'),b=document.querySelector('.burger');if(!m||!b)return;const set=o=>{m.classList.toggle('open',o);m.setAttribute('aria-hidden',String(!o));document.body.classList.toggle('mm-lock',o);b.setAttribute('aria-expanded',String(o))};b.setAttribute('aria-controls','mm');b.setAttribute('aria-expanded','false');b.addEventListener('click',()=>set(true));m.querySelector('.mm-x').addEventListener('click',()=>set(false));m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));addEventListener('keydown',e=>{if(e.key==='Escape')set(false)})})()</script>
