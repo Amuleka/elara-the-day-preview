@@ -323,6 +323,36 @@ footer a{text-decoration:none}
   .v-close{padding:100px 22px}
   .v-close h2{font-size:56px}
 }
+
+/* Investment v4 · triptych + timeline */
+.i-tri{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 8px}
+.i-tri .ph{aspect-ratio:4/3}
+.i-line{padding:0 0 190px}
+.i-line .v-open{margin-bottom:90px}
+.i-track{display:grid;grid-template-columns:repeat(5,1fr);position:relative}
+.i-track::before{content:"";position:absolute;left:0;right:0;top:46px;height:1px;background:var(--rule)}
+.i-stop{padding-right:30px;position:relative}
+.i-stop .t{display:block;height:30px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--acc)}
+.i-stop .d{display:block;width:11px;height:11px;border-radius:50%;background:var(--acc);margin:10px 0 34px}
+.i-stop.day .d{width:17px;height:17px;margin:7px 0 31px -3px;background:var(--bg);border:1px solid var(--acc)}
+.i-stop b{display:block;font-family:var(--serif);font-style:italic;font-weight:400;font-size:28px;line-height:1.15}
+.i-stop p{font-size:15px;line-height:1.55;color:var(--mid);margin-top:12px;max-width:210px;text-wrap:balance}
+.v-chg .row div b{margin-top:0}
+@media (max-width:820px){
+  .i-tri{grid-template-columns:1fr 1fr;gap:6px;padding:0 6px}
+  .i-tri .ph:first-child{grid-column:1/3}
+  .i-line{padding-bottom:110px}
+  .i-line .v-open{margin-bottom:56px}
+  .i-track{grid-template-columns:1fr;row-gap:44px}
+  .i-track::before{display:none}
+  .i-stop:not(:last-child)::before{content:"";position:absolute;left:5px;top:8px;bottom:-52px;width:1px;background:var(--rule)}
+  .i-stop{padding:0 0 0 40px}
+  .i-stop .t{height:auto}
+  .i-stop .d{position:absolute;left:0;top:2px;margin:0}
+  .i-stop.day .d{left:-3px;top:-1px;margin:0}
+  .i-stop b{margin-top:8px;font-size:26px}
+  .i-stop p{max-width:none}
+}
 </style>
 </head>
 <body>
@@ -341,7 +371,11 @@ footer a{text-decoration:none}
 <!-- Title: the page's mark, then one big photo -->
 <section class="v-title" id="top">
   <div class="head"><h1><span class="v-mark">The <i>investment</i></span><span class="v-kick">How it works · What it costs</span></h1></div>
-  <div class="v-cover card"><img src="img/A91A8597.jpg" alt="Anna and Eric standing together at the end of a dock on the lake" fetchpriority="high"></div>
+  <div class="i-tri">
+    <div class="ph card"><img src="img/3U2A4160.jpg" alt="The ceremony among tall pines, guests seated on both sides" fetchpriority="high"></div>
+    <div class="ph card"><img src="img/A91A8403.jpg" alt="The couple holding hands during the vows, in black and white"></div>
+    <div class="ph card"><img src="img/A91A8559.jpg" alt="The couple kissing on the dock" style="object-position:42% 50%"></div>
+  </div>
 </section>
 
 <!-- The approach, said once -->
@@ -350,37 +384,16 @@ footer a{text-decoration:none}
   <p class="rv">A little direction when the light needs it, <span class="it">then I step back.</span></p>
 </section>
 
-<!-- The year before: five steps, in order -->
-<section class="v-year" id="year">
+<!-- The year before: one line, five stops -->
+<section class="i-line" id="year">
   <div class="wrap">
-    <div class="v-open"><span class="label">The year before</span><span class="rule"></span><h2>Five steps, <span class="it">in order.</span></h2></div>
-
-    <div class="v-step rv">
-      <div class="ph p card"><img src="img/A91A7337.jpg" alt="A wedding dress hanging in a tall cabin window" loading="lazy"></div>
-      <div><span class="v-num">01</span><span class="v-time">12 months before</span><span class="v-ct">The inquiry</span><p class="v-note">Tell me about your day. <span class="it">A personal reply within 24 hours.</span></p></div>
-    </div>
-
-    <div class="v-step flip rv">
-      <div class="ph p card"><img src="img/A91A7603.jpg" alt="Anna looking back over her shoulder on the balcony" loading="lazy" style="object-position:50% 25%"></div>
-      <div style="justify-self:end"><span class="v-num">02</span><span class="v-time">Within a week</span><span class="v-ct">A conversation</span><p class="v-note">Your people, your venue, <span class="it">what matters most.</span></p></div>
-    </div>
-
-    <div class="v-step wide rv">
-      <div class="ph l card"><img src="img/A91A7556.jpg" alt="Eric buttoning his vest among the pines" loading="lazy" style="object-position:50% 30%"></div>
-      <div><span class="v-num">03</span><span class="v-time">Six weeks before</span><span class="v-ct">The plan</span><p class="v-note">The day shaped around <span class="it">the best light.</span></p></div>
-    </div>
-  </div>
-
-  <div class="v-wide card rv"><img src="img/3U2A4160.jpg" alt="The ceremony among tall pines, guests seated on both sides" loading="lazy"></div>
-  <div class="wrap">
-    <div class="v-below">
-      <div><span class="v-num">04</span><span class="v-time">The day</span><span class="v-ct">Present, not posed</span><p class="v-note">I stay close for the vows, <span class="it">then give you room to be together.</span></p></div>
-      <div class="ph l card rv"><img src="img/A91A8403.jpg" alt="Anna and Eric holding hands during the vows, in black and white" loading="lazy"></div>
-    </div>
-
-    <div class="v-step wide rv">
-      <div class="ph l card"><img src="img/A91A8559.jpg" alt="Anna and Eric kissing on the dock" loading="lazy"></div>
-      <div><span class="v-num">05</span><span class="v-time">Six weeks after</span><span class="v-ct">The gallery</span><p class="v-note">First favourites in days. <span class="it">Everything in six weeks.</span></p></div>
+    <div class="v-open"><span class="label">The year before</span><span class="rule"></span><h2>From hello <span class="it">to&nbsp;the&nbsp;gallery.</span></h2></div>
+    <div class="i-track">
+      <div class="i-stop rv"><span class="t">12 months before</span><span class="d"></span><b>The inquiry</b><p>A personal reply within 24&nbsp;hours.</p></div>
+      <div class="i-stop rv"><span class="t">Within a week</span><span class="d"></span><b>A conversation</b><p>Your people, your venue, what matters&nbsp;most.</p></div>
+      <div class="i-stop rv"><span class="t">Six weeks before</span><span class="d"></span><b>The plan</b><p>The day shaped around the best&nbsp;light.</p></div>
+      <div class="i-stop day rv"><span class="t">The day</span><span class="d"></span><b>Never posed</b><p>Close for the vows, then room to be&nbsp;together.</p></div>
+      <div class="i-stop rv"><span class="t">Six weeks after</span><span class="d"></span><b>The gallery</b><p>First favourites in days, everything in six&nbsp;weeks.</p></div>
     </div>
   </div>
 </section>
@@ -393,7 +406,7 @@ footer a{text-decoration:none}
       <span class="v-open" style="display:block;margin:0"><span class="rule"></span></span>
       <span class="from">Wedding collections begin at</span>
       <span class="amt">$5,800</span>
-      <p class="most">Most couples invest $7,000–$9,000.<small>With an engagement session, a welcome party or an album.</small></p>
+      <p class="most">Most couples invest $7,000–$9,000.<small>With an engagement session, a welcome party or an&nbsp;album.</small></p>
     </div>
     <div class="v-incl">
       <div class="ph card rv"><img src="img/A91A8633.jpg" alt="Anna's hand and rings resting on Eric's suit" loading="lazy"></div>
@@ -420,10 +433,10 @@ footer a{text-decoration:none}
   <div class="wrap">
     <div class="v-open" style="margin-bottom:70px"><span class="label">What changes the price</span><span class="rule"></span></div>
     <div class="row">
-      <div class="rv"><em>i.</em><b>Hours</b><span>Early starts, late send-offs.</span></div>
-      <div class="rv"><em>ii.</em><b>More days</b><span>Welcome parties, brunches.</span></div>
-      <div class="rv"><em>iii.</em><b>Travel</b><span>Quoted at cost.</span></div>
-      <div class="rv"><em>iv.</em><b>Heirlooms</b><span>Albums and prints.</span></div>
+      <div class="rv"><b>Hours</b><span>Early starts, late&nbsp;send&#8209;offs.</span></div>
+      <div class="rv"><b>More days</b><span>Welcome parties, brunches.</span></div>
+      <div class="rv"><b>Travel</b><span>Quoted at cost.</span></div>
+      <div class="rv"><b>Heirlooms</b><span>Albums and prints.</span></div>
     </div>
   </div>
 </section>
