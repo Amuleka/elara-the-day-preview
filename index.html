@@ -165,7 +165,7 @@ a{color:inherit}
 
 /* words */
 .words{padding:140px 0 150px;text-align:center;background:var(--tint)}
-.words .q{font-family:var(--serif);font-style:italic;font-size:40px;line-height:1.25;max-width:900px;margin:30px auto 0;min-height:160px}
+.words .q{text-wrap:balance;font-family:var(--serif);font-style:italic;font-size:40px;line-height:1.25;max-width:900px;margin:30px auto 0;min-height:160px}
 .words .who{margin-top:30px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mid)}
 .words .ctrl{margin-top:36px;display:flex;justify-content:center;align-items:center;gap:26px}
 .words button{background:none;border:0;border-bottom:1px solid currentColor;color:var(--ink);padding:0 0 3px;cursor:pointer;font:inherit;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600}
@@ -311,6 +311,34 @@ footer a{text-decoration:none}
 @media (prefers-reduced-motion:no-preference){
   .rv{opacity:0;transition:opacity .6s ease}
   .rv.in{opacity:1}
+}
+
+/* Footer v2 · photo strip + name mark */
+footer.ft{background:var(--deep);color:var(--bg);padding:0;overflow:hidden}
+.ft-strip{display:grid;grid-template-columns:repeat(6,1fr)}
+.ft-strip a{display:block;aspect-ratio:1/1;overflow:hidden}
+.ft-strip img{width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
+.ft-strip a:hover img{transform:scale(1.04)}
+.ft-ig{display:flex;justify-content:space-between;align-items:baseline;padding:26px 40px 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:#C9A15A}
+.ft-ig a{color:var(--bg);text-decoration:none;border-bottom:1px solid #C9A15A;padding-bottom:3px}
+.ft-main{text-align:center;padding:110px 40px 0}
+.ft-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 38px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+.ft-nav a{color:var(--bg);text-decoration:none}
+.ft-nav a:hover{color:#C9A15A}
+.ft-places{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 28px;margin-top:26px;font-family:var(--serif);font-style:italic;font-size:19px;color:rgba(247,245,240,.62)}
+.ft-places a{color:inherit;text-decoration:none}.ft-places a:hover{color:var(--bg)}
+.ft-mark{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(84px,17.5vw,268px);line-height:.78;letter-spacing:-.035em;white-space:nowrap;margin:110px 0 0;color:var(--bg)}
+.ft-mark i{font-style:italic}
+.ft-legal{display:flex;justify-content:space-between;padding:34px 40px 32px;margin-top:40px;border-top:1px solid rgba(247,245,240,.14);font-size:12px;color:rgba(247,245,240,.5)}
+.ft-legal a{color:inherit;text-decoration:none}
+@media (max-width:820px){
+  .ft-strip{grid-template-columns:repeat(3,1fr)}
+  .ft-ig{padding:20px 20px 0;font-size:10px;letter-spacing:.16em}
+  .ft-main{padding:80px 20px 0}
+  .ft-nav{gap:14px 24px;font-size:11px}
+  .ft-places{font-size:17px;gap:4px 18px}
+  .ft-mark{font-size:21vw;margin-top:80px}
+  .ft-legal{flex-direction:column;gap:8px;padding:26px 20px 110px;text-align:center;align-items:center}
 }
 </style>
 </head>
@@ -503,16 +531,15 @@ footer a{text-decoration:none}
 </section>
 
 <!-- Footer -->
-<footer id="footer">
-  <div class="wrap">
-    <div class="grid">
-      <div><p class="sig">Elara Rose</p></div>
-      <div><h4>Explore</h4><ul><li><a href="about.html">About</a></li><li><a href="portfolio.html">Portfolio</a></li><li><a href="experience.html">Investment</a></li><li><a href="#">Journal</a></li></ul></div>
-      <div><h4>Offerings</h4><ul><li>Weddings</li><li>Elopements</li><li>Engagements</li><li>Couples</li></ul></div>
-      <div><h4>Where I photograph</h4><ul><li>Salt Lake City</li><li><a href="locations/park-city.html">Park City &amp; Deer Valley</a></li><li>Sundance &amp; Provo</li><li>Moab &amp; Southern Utah</li><li>Destination</li></ul></div>
-    </div>
-    <div class="legal"><span>© Elara Rose 2027 · Demo photos by Gabrielle</span><span>Terms · Privacy</span></div>
+<footer id="footer" class="ft">
+  <div class="ft-strip"><a href="#" aria-label="Instagram"><img src="img/A91A7735.jpg" alt="" loading="lazy" style="object-position:82% 40%"></a><a href="#" aria-label="Instagram"><img src="img/A91A8403.jpg" alt="" loading="lazy" style="object-position:50% 40%"></a><a href="#" aria-label="Instagram"><img src="img/A91A8570.jpg" alt="" loading="lazy" style="object-position:50% 35%"></a><a href="#" aria-label="Instagram"><img src="img/A91A8633.jpg" alt="" loading="lazy" style="object-position:50% 50%"></a><a href="#" aria-label="Instagram"><img src="img/A91A9247.jpg" alt="" loading="lazy" style="object-position:50% 50%"></a><a href="#" aria-label="Instagram"><img src="img/A91A9261.jpg" alt="" loading="lazy" style="object-position:62% 45%"></a></div>
+  <div class="ft-ig"><span>Follow along</span><a href="#">@elararose</a></div>
+  <div class="ft-main">
+    <nav class="ft-nav" aria-label="Footer"><a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="experience.html">Investment</a><a href="locations/park-city.html">Locations</a><a href="#">Journal</a><a href="inquire.html">Inquire</a></nav>
+    <p class="ft-places"><span>Salt Lake City</span><a href="locations/park-city.html">Park City &amp; Deer Valley</a><span>Sundance &amp; Provo</span><span>Moab &amp; Southern Utah</span><span>Destination</span></p>
+    <span class="ft-mark" aria-hidden="true">Elara <i>Rose</i></span>
   </div>
+  <div class="ft-legal"><span>© Elara Rose 2027 · Demo photos by Gabrielle</span><span><a href="#">Terms</a> · <a href="#">Privacy</a></span></div>
 </footer>
 
 <a class="sticky" href="#inquire" id="sticky">Inquire <span>Now booking 2027 · 2028</span></a>
