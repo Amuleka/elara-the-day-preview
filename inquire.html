@@ -116,6 +116,33 @@ footer a{text-decoration:none}
 .band-tint{background:var(--tint)}
 .band-gold{background:var(--gold)}
 .arule{display:block;width:44px;height:1px;background:var(--acc);margin:18px 0 22px}
+
+/* Inquire v4 · photo + letter split */
+.q{display:grid;grid-template-columns:5fr 7fr;padding-top:72px;min-height:100vh}
+.q-ph{position:sticky;top:72px;height:calc(100vh - 72px);overflow:hidden}
+.q-ph img{width:100%;height:100%;object-fit:cover;object-position:50% 28%}
+.q-ph figcaption{position:absolute;left:24px;bottom:20px;font-family:var(--serif);font-style:italic;font-size:15px;color:#fff;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.q-tx{padding:110px 90px 130px;max-width:780px}
+.q-tx h1{font-family:var(--serif);font-weight:400;font-size:88px;line-height:.98;letter-spacing:-.025em}
+.q-tx h1 i{display:block;font-style:italic;font-size:inherit;color:inherit;margin:0;letter-spacing:inherit;padding:0}
+.q-tx .r{display:block;width:44px;height:1px;background:var(--acc);margin:40px 0 30px}
+.q-lead{font-size:19px;line-height:1.65;max-width:480px;color:#4b382b}
+.q-lead i{font-family:var(--serif)}
+.q-meta{display:flex;gap:30px;flex-wrap:wrap;margin:26px 0 80px;font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--acc)}
+.q-meta a{color:inherit}
+.q-dear{font-family:var(--serif);font-style:italic;font-size:30px;margin-bottom:34px}
+.q-alt{margin-top:40px;font-size:15px;color:var(--mid)}
+.q-alt i{font-family:var(--serif);color:var(--ink)}
+@media (max-width:820px){
+  .q{grid-template-columns:1fr;padding-top:64px}
+  .q-ph{position:relative;top:0;height:auto;aspect-ratio:4/3}
+  .q-ph img{object-position:50% 22%}
+  .q-tx{padding:56px 22px 90px}
+  .q-tx h1{font-size:54px}
+  .q-lead{font-size:17px}
+  .q-meta{gap:14px;margin-bottom:56px}
+  .q-dear{font-size:26px}
+}
 </style>
 </head>
 <body>
@@ -131,30 +158,17 @@ footer a{text-decoration:none}
   </div>
 </header>
 
-<!-- Inquire: what happens next | the letter -->
-<section class="inq">
-  <div class="wrap">
-    <div class="grid">
-      <aside class="side">
-        <span class="label">Inquire</span>
-        <h1>Tell me<i>about your day.</i></h1>
-        <p class="lead">Write as much or as little as you like. I read every letter myself and reply personally, usually the same day.</p>
-        <span class="avail">Now booking 2027 · 2028</span>
-        <ol class="next">
-          <li><span>01</span><div><b>I read your letter</b><small>And check my calendar for your date.</small></div></li>
-          <li><span>02</span><div><b>You hear from me</b><small>Within 24 hours, with availability and the collection guide.</small></div></li>
-          <li><span>03</span><div><b>We talk</b><small>A relaxed call about your plans, no pressure.</small></div></li>
-        </ol>
-        <p class="from">Collections begin at $5,800 · <a href="experience.html">See what’s included</a></p>
-      </aside>
-
-      <div>
-        <div class="paper rv">
-          <div class="in">
-            <p class="dear">Dear Rose,</p>
-            <p>Here’s a little about us and our day.</p>
-            <!-- Showit: rebuild with the native Form element; same fields, same order. -->
-            <form id="letter" action="thank-you.html">
+<!-- Inquire: one photo, one letter -->
+<section class="q" id="top">
+  <figure class="q-ph"><img src="img/A91A7748.jpg" alt="The bride on the balcony, looking out over the trees" fetchpriority="high"></figure>
+  <div class="q-tx">
+    <h1>Tell me <i>about your day.</i></h1>
+    <span class="r"></span>
+    <p class="q-lead">Write as much or as little as you like. I read every letter myself, and you’ll hear back within 24&nbsp;hours with my availability and the collection&nbsp;guide.</p>
+    <p class="q-meta"><span>Now booking 2027 · 2028</span><a href="experience.html">Collections from $5,800</a></p>
+    <p class="q-dear">Dear Rose,</p>
+    <!-- Showit: rebuild with the native Form element; same fields, same order. -->
+    <form id="letter" action="thank-you.html">
               <div class="f"><label for="n">Your names</label><input id="n" name="names" autocomplete="name" placeholder="Anna &amp; Eric" required></div>
               <div class="f"><label for="e">Email</label><input id="e" name="email" type="email" autocomplete="email" required></div>
               <div class="f"><label for="d">Wedding date</label><input id="d" name="date" placeholder="Or season, if not set"></div>
@@ -167,14 +181,7 @@ footer a{text-decoration:none}
               <div class="f full"><label for="m">Tell me about your day</label><textarea id="m" name="message" placeholder="Where, who, and what matters most to you."></textarea></div>
               <div class="yours"><p>Yours,<small>Personal reply within 24 hours.</small></p><button type="submit">Send my letter</button></div>
             </form>
-          </div>
-        </div>
-        <div class="under">
-          <div><b>Not ready yet?</b>Read <a href="experience.html">how it works and what it costs</a> first.</div>
-          <div><b>Prefer email?</b>Write to hello@yourstudio.com</div>
-        </div>
-      </div>
-    </div>
+    <p class="q-alt">Prefer email? <i>hello@yourstudio.com</i></p>
   </div>
 </section>
 
