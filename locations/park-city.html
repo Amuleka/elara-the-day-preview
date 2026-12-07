@@ -45,13 +45,12 @@ h1 i{display:block;font-size:.24em;line-height:1.15;letter-spacing:-.01em;color:
 .open p.lede{font-size:20px;line-height:1.6;letter-spacing:-.005em;text-wrap:balance}
 .open p.facts{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.6;color:var(--mid);margin-top:16px;text-wrap:pretty}
 
-/* gallery: prints of varied size on one line */
-.prints{display:flex;justify-content:center;align-items:center;gap:28px;margin-top:84px;padding:0 20px}
+/* gallery: one band, native shapes, flush with the title and dek */
+.prints{display:grid;grid-template-columns:2fr 4.5fr 2fr;gap:20px;max-width:1200px;margin:84px auto 0;padding:0 40px}
 .prints figure{margin:0}
-.prints .a{width:19%}.prints .b{width:24%}.prints .c{width:17%}.prints .d{width:21%}
-.prints img{border-radius:0}
-.prints .a img{aspect-ratio:3/4}.prints .b img{aspect-ratio:2/3}.prints .c img{aspect-ratio:1/1}.prints .d img{aspect-ratio:4/5}
-.prints figcaption{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:var(--soft);margin-top:9px;font-weight:500}
+.prints img{width:100%;height:100%;object-fit:cover;border-radius:0;display:block}
+.prints .a img,.prints .c img{aspect-ratio:2/3}
+.prints .b img{aspect-ratio:3/2}
 
 /* light by season: sticky photo + seasons as an essay */
 .light{margin-top:170px;display:grid;grid-template-columns:1fr 1fr;gap:0;align-items:start}
@@ -144,9 +143,8 @@ footer a{text-decoration:none}
   .open .dek{margin-top:34px;padding-top:22px}
   .open p.lede{font-size:18px}
   .open p.facts{font-size:16.5px;margin-top:12px}
-  .prints{flex-wrap:wrap;gap:14px;margin-top:48px;padding:0 20px;align-items:flex-start}
-  .prints .a,.prints .b,.prints .c,.prints .d{width:calc(50% - 7px)}
-  .prints .b,.prints .d{margin-top:32px}
+  .prints{grid-template-columns:1fr 1fr;gap:12px;margin-top:48px;padding:0 20px}
+  .prints .b{grid-column:1/-1;grid-row:1}
   .light{grid-template-columns:1fr;margin-top:100px}
   .light .pin{position:relative;top:auto;aspect-ratio:3/2}
   .light .txt{padding:60px 20px 0}
@@ -238,9 +236,8 @@ footer.ft{background:var(--deep);color:var(--bg);padding:0;overflow:hidden}
   </div>
   <div class="prints rv">
     <figure class="a"><img src="../img/A91A7603.jpg" alt="A bride looking back on a balcony among pines" loading="lazy" style="object-position:50% 25%"></figure>
-    <figure class="b"><img src="../img/A91A7776.jpg" alt="A bride with two guests under the pines" loading="lazy" style="object-position:50% 30%"></figure>
-    <figure class="c"><img src="../img/A91A8347.jpg" alt="A ceremony among tall pines" loading="lazy"></figure>
-    <figure class="d"><img src="../img/A91A7471.jpg" alt="Groomsmen walking a forest road" loading="lazy"></figure>
+    <figure class="b"><img src="../img/A91A8347.jpg" alt="A ceremony among tall pines" loading="lazy"></figure>
+    <figure class="c"><img src="../img/A91A7776.jpg" alt="A bride with two guests under the pines" loading="lazy" style="object-position:50% 30%"></figure>
   </div>
 </section>
 
