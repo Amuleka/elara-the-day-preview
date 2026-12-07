@@ -143,9 +143,75 @@ footer a{text-decoration:none}
 .band-tint{background:var(--tint)}
 .band-gold{background:var(--gold)}
 .arule{display:block;width:44px;height:1px;background:var(--acc);margin:18px 0 22px}
+
+/* Portfolio v4 · dark gallery index */
+body.pf{background:var(--deep);color:var(--bg)}
+.pf .nav{background:var(--deep)}
+.pf .nav.scrolled{border-bottom-color:rgba(247,245,240,.14)}
+.pf .logo,.pf .links a{color:var(--bg)}
+.pf .links a.on{border-bottom-color:var(--bg)}
+.pf .btn{color:var(--bg)!important;border-bottom-color:var(--bg)}
+.pf .burger i{background:var(--bg)}
+.pf footer{background:var(--bg);color:var(--ink)}
+.pf .sticky{background:var(--bg);color:var(--ink)}
+.pf .sticky span{color:var(--mid)}
+.p-head{padding:130px 40px 56px;text-align:center}
+.p-mark{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(80px,10vw,156px);line-height:.92;letter-spacing:-.025em}
+.p-mark{white-space:nowrap}
+.p-mark i{font-style:italic;display:inline;font-size:inherit;color:inherit;margin:0;padding:0;letter-spacing:inherit}
+.p-kick{display:block;font-family:var(--sans);font-style:normal;font-size:11px;letter-spacing:.32em;text-transform:uppercase;font-weight:500;color:#C9A15A;margin-top:26px}
+.p-filter{display:flex;justify-content:center;gap:34px;margin-top:46px}
+.p-filter button{background:none;border:0;color:rgba(247,245,240,.55);font-family:var(--serif);font-style:italic;font-size:21px;cursor:pointer;padding:0 0 4px;border-bottom:1px solid transparent}
+.p-filter button.on{color:var(--bg);border-bottom-color:#C9A15A}
+.p-wrap{max-width:1360px;margin:0 auto;padding:0 40px}
+.p-feat{display:block;text-decoration:none;color:inherit;margin-bottom:150px}
+.p-feat .ph{aspect-ratio:16/9}
+.p-feat .ph img{object-position:50% 80%}
+.p-cap{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding-top:18px;border-top:0}
+.p-cap b{font-family:var(--serif);font-style:italic;font-weight:400;font-size:26px;line-height:1.2}
+.p-cap span{font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:#C9A15A;white-space:nowrap}
+.p-feat .p-cap b{font-size:44px}
+.p-feat .p-cap em{font-style:normal;font-size:14px;letter-spacing:.06em;color:var(--bg);border-bottom:1px solid #C9A15A;padding-bottom:3px}
+.p-feat .sub{display:block;font-size:11px;letter-spacing:.24em;text-transform:uppercase;font-weight:500;color:#C9A15A;margin-top:6px}
+.p-idx{display:grid;grid-template-columns:repeat(12,1fr);column-gap:28px;row-gap:120px;align-items:end}
+.p-it{display:block;text-decoration:none;color:inherit}
+.p-it .ph{overflow:hidden}
+.p-it img{transition:transform .9s ease}
+.p-it:hover img{transform:scale(1.025)}
+.p-it.hide{display:none}
+.l8{grid-column:span 8}.l8 .ph{aspect-ratio:3/2}
+.p4{grid-column:span 4}.p4 .ph{aspect-ratio:4/5}
+.p5{grid-column:span 5}.p5 .ph{aspect-ratio:4/5}
+.l7{grid-column:span 7}.l7 .ph{aspect-ratio:3/2}
+.l6{grid-column:span 6}.l6 .ph{aspect-ratio:3/2}
+.w12{grid-column:span 12}.w12 .ph{aspect-ratio:2.2/1}
+.up{align-self:start}
+.p-ask{text-align:center;padding:190px 40px 170px}
+.p-ask .r{display:block;width:44px;height:1px;background:#C9A15A;margin:0 auto 40px}
+.p-ask p{font-family:var(--serif);font-size:44px;line-height:1.2;max-width:820px;margin:0 auto;text-wrap:balance}
+.p-ask small{display:block;font-family:var(--sans);font-size:16px;color:rgba(247,245,240,.6);margin-top:22px;line-height:1.6}
+.p-ask a{display:inline-block;margin-top:40px;background:var(--bg);color:var(--ink);text-decoration:none;padding:15px 28px;font-weight:600;font-size:14px;letter-spacing:.06em}
+@media (max-width:820px){
+  .p-head{padding:110px 16px 50px}
+  .p-mark{font-size:60px}
+  .p-kick{font-size:10px;letter-spacing:.24em;margin-top:16px}
+  .p-filter{gap:22px;margin-top:32px}.p-filter button{font-size:18px}
+  .p-wrap{padding:0 16px}
+  .p-feat{margin-bottom:90px}
+  .p-feat .ph{aspect-ratio:4/5}
+  .p-cap{flex-direction:column;gap:6px}
+  .p-feat .p-cap b{font-size:32px}
+  .p-idx{grid-template-columns:1fr;row-gap:64px}
+  .l8,.p4,.p5,.l7,.l6,.w12{grid-column:auto}
+  .p4,.p5{width:82%}
+  .p-it.r{margin-left:auto}
+  .w12 .ph{aspect-ratio:4/5}
+  .p-ask{padding:110px 22px 120px}
+  .p-ask p{font-size:30px}
+}
 </style>
 </head>
-<body>
+<body class="pf">
 
 <header class="nav">
   <div class="navcard">
@@ -158,59 +224,33 @@ footer a{text-decoration:none}
   </div>
 </header>
 
-<!-- Portfolio: featured story + catalogue -->
-<section class="top">
-  <div class="wrap">
-    <div class="grid">
-      <div><span class="label">Portfolio</span><h1>Love stories,<i>one day at a time.</i></h1></div>
-      <div class="filter" role="group" aria-label="Filter stories">
-        <button class="on" data-f="all">All<sup>10</sup></button><button data-f="wedding">Weddings<sup>6</sup></button><button data-f="elopement">Elopements<sup>4</sup></button>
-      </div>
-    </div>
-    <div class="meta"><span class="label">Each story is one whole day, in order</span><span class="label">Utah &amp; destination</span></div>
+<section class="p-head" id="top">
+  <h1><span class="p-mark">The <i>work</i></span><span class="p-kick">Weddings &amp; elopements · Utah and beyond</span></h1>
+  <div class="p-filter" role="group" aria-label="Filter stories"><button class="on" data-f="all">All</button><button data-f="wedding">Weddings</button><button data-f="elopement">Elopements</button></div>
+</section>
+
+<section class="p-wrap">
+  <a class="p-feat p-it" href="stories/anna-eric.html" data-type="wedding">
+    <div class="ph card"><img src="img/A91A8597.jpg" alt="Anna and Eric at the end of the dock" fetchpriority="high"></div>
+    <div class="p-cap"><div><b>Anna &amp; Eric</b><span class="sub">In the pines, by the lake · Autumn</span></div><em>View the story</em></div>
+  </a>
+  <div class="p-idx">
+      <a class="p-it l8 rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/paris.jpg" alt="Elena and Marcus walking a Paris street" loading="lazy" style="object-position:62% 50%"></div><div class="p-cap"><b>Elena &amp; Marcus</b><span>Paris, France</span></div></a>
+      <a class="p-it p4 rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/confetti.jpg" alt="Maya and Sebastian under confetti" loading="lazy" style="object-position:50% 30%"></div><div class="p-cap"><b>Maya &amp; Sebastian</b><span>Sundance, Utah</span></div></a>
+      <a class="p-it p4 rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/vows.jpg" alt="Sofia and Daniel kissing after the vows" loading="lazy" style="object-position:50% 30%"></div><div class="p-cap"><b>Sofia &amp; Daniel</b><span>Park City, Utah</span></div></a>
+      <a class="p-it l8 r rv" href="#" data-type="elopement"><div class="ph card"><img src="stock/cave.jpg" alt="Ava and Leo inside a sea cave" loading="lazy" style="object-position:58% 50%"></div><div class="p-cap"><b>Ava &amp; Leo</b><span>Big Sur, California</span></div></a>
+      <a class="p-it w12 rv" href="#" data-type="elopement"><div class="ph card"><img src="stock/sunset.jpg" alt="Lena and Sam on the beach at sunset" loading="lazy" style="object-position:40% 55%"></div><div class="p-cap"><b>Lena &amp; Sam</b><span>Oregon coast</span></div></a>
+      <a class="p-it l7 rv" href="#" data-type="elopement"><div class="ph card"><img src="stock/fieldwide.jpg" alt="Hannah and Luca in a field of grass" loading="lazy" style="object-position:52% 50%"></div><div class="p-cap"><b>Hannah &amp; Luca</b><span>Antelope Island, Utah</span></div></a>
+      <a class="p-it p5 r rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/hero.jpg" alt="Isla and Noah under a floral ceiling" loading="lazy" style="object-position:50% 40%"></div><div class="p-cap"><b>Isla &amp; Noah</b><span>Salt Lake City, Utah</span></div></a>
+      <a class="p-it l6 rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/people.jpg" alt="Mia and Jonah walking with their guests" loading="lazy" style="object-position:50% 35%"></div><div class="p-cap"><b>Mia &amp; Jonah</b><span>Tulum, Mexico</span></div></a>
+      <a class="p-it l6 r rv" href="#" data-type="elopement"><div class="ph card"><img src="stock/cafe.jpg" alt="Clara and Theo outside a café" loading="lazy" style="object-position:45% 50%"></div><div class="p-cap"><b>Clara &amp; Theo</b><span>Lyon, France</span></div></a>
   </div>
 </section>
 
-<section class="feat" data-type="wedding">
-  <div class="wrap">
-    <a href="stories/anna-eric.html">
-      <div>
-        <div class="cover card"><img src="img/A91A8597.jpg" alt="Anna and Eric at the end of the dock" fetchpriority="high"></div>
-        <div class="strip"><span><img src="img/A91A7735.jpg" alt="" loading="lazy"><small>Fr. 7735</small></span><span><img src="img/A91A8388.jpg" alt="" loading="lazy"><small>Fr. 8388</small></span><span><img src="img/A91A7784.jpg" alt="" loading="lazy"><small>Fr. 7784</small></span><span><img src="img/A91A8735.jpg" alt="" loading="lazy"><small>Fr. 8735</small></span><span><img src="img/A91A9181.jpg" alt="" loading="lazy"><small>Fr. 9181</small></span><span><img src="img/A91A9262.jpg" alt="" loading="lazy"><small>Fr. 9262</small></span></div>
-      </div>
-      <div class="t">
-        <span class="no">No. 01 · Latest</span>
-        <b>Anna &amp; Eric</b>
-        <p>A cabin in the pines, vows under the trees and twenty minutes at the water.</p>
-        <dl class="facts"><div><dt>Place</dt><dd>In the pines, by the lake</dd></div><div><dt>Season</dt><dd>Autumn</dd></div><div><dt>The day</dt><dd>Five chapters · 30 frames</dd></div></dl>
-        <span class="ulink">Read their day →</span>
-      </div>
-    </a>
-  </div>
-</section>
-
-<section class="cat">
-  <div class="wrap">
-    <div class="head"><h2>The <span class="it">archive</span></h2><span class="label" id="count">10 stories</span></div>
-    <div class="grid3">
-      <a class="item rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/confetti.jpg" alt="Maya and Sebastian, wedding in Sundance, Utah" loading="lazy" style="object-position:50% 25%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 02</span><span class="label">Wedding</span></div><b>Maya &amp; Sebastian</b><small>Sundance, Utah · Summer</small></a>
-      <a class="item rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/paris.jpg" alt="Elena and Marcus, wedding in Paris, France" loading="lazy" style="object-position:62% 50%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 03</span><span class="label">Wedding</span></div><b>Elena &amp; Marcus</b><small>Paris, France · Spring</small></a>
-      <a class="item rv" href="#" data-type="elopement"><div class="ph card"><img src="stock/fieldwide.jpg" alt="Hannah and Luca, elopement in Antelope Island, Utah" loading="lazy" style="object-position:50% 45%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 04</span><span class="label">Elopement</span></div><b>Hannah &amp; Luca</b><small>Antelope Island, Utah · Autumn</small></a>
-      <a class="item rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/vows.jpg" alt="Sofia and Daniel, wedding in Park City, Utah" loading="lazy" style="object-position:50% 25%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 05</span><span class="label">Wedding</span></div><b>Sofia &amp; Daniel</b><small>Park City, Utah · Summer</small></a>
-      <a class="item rv" href="#" data-type="elopement"><div class="ph card"><img src="stock/cave.jpg" alt="Ava and Leo, elopement in Big Sur, California" loading="lazy" style="object-position:58% 50%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 06</span><span class="label">Elopement</span></div><b>Ava &amp; Leo</b><small>Big Sur, California · Winter</small></a>
-      <a class="item rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/hero.jpg" alt="Isla and Noah, wedding in Salt Lake City, Utah" loading="lazy" style="object-position:50% 30%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 07</span><span class="label">Wedding</span></div><b>Isla &amp; Noah</b><small>Salt Lake City, Utah · Winter</small></a>
-      <a class="item rv" href="#" data-type="wedding"><div class="ph card"><img src="stock/people.jpg" alt="Mia and Jonah, wedding in Tulum, Mexico" loading="lazy" style="object-position:50% 30%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 08</span><span class="label">Wedding</span></div><b>Mia &amp; Jonah</b><small>Tulum, Mexico · Spring</small></a>
-      <a class="item rv" href="#" data-type="elopement"><div class="ph card"><img src="stock/cafe.jpg" alt="Clara and Theo, elopement in Lyon, France" loading="lazy" style="object-position:45% 50%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 09</span><span class="label">Elopement</span></div><b>Clara &amp; Theo</b><small>Lyon, France · Autumn</small></a>
-      <a class="item rv" href="#" data-type="elopement"><div class="ph card"><img src="stock/sunset.jpg" alt="Lena and Sam, elopement in Oregon coast" loading="lazy" style="object-position:44% 50%"><span class="go">Read their day →</span></div><div class="ln"><span class="label">No. 10</span><span class="label">Elopement</span></div><b>Lena &amp; Sam</b><small>Oregon coast · Autumn</small></a>
-    </div>
-  </div>
-</section>
-
-<section class="ask">
-  <div class="wrap">
-    <p>Planning at a venue like one of these? <span class="it">Ask to see a full gallery.</span><small>Every couple who inquires can see a complete wedding from start to finish, not just the highlights.</small></p>
-    <a class="btn2" href="inquire.html">Ask for a full gallery</a>
-  </div>
+<section class="p-ask">
+  <span class="r"></span>
+  <p>Planning somewhere like this? <i>Ask to see a full&nbsp;gallery.</i><small>Every couple who inquires can see one complete wedding, start to finish.</small></p>
+  <a href="inquire.html">Ask for a full gallery</a>
 </section>
 
 <footer>
@@ -230,12 +270,10 @@ footer a{text-decoration:none}
 <script>
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
 document.querySelectorAll('.rv').forEach(el=>io.observe(el));
-// Filter (custom code: one script, reads data-type; without it all stories show)
-const bs=[...document.querySelectorAll('.filter button')],its=[...document.querySelectorAll('.item')],feat=document.querySelector('.feat'),cnt=document.getElementById('count');
-bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;let n=0;
-  its.forEach(i=>{const s=f==='all'||i.dataset.type===f;i.classList.toggle('hide',!s);if(s)n++});
-  const fs=f==='all'||feat.dataset.type===f;feat.style.display=fs?'':'none';if(fs)n++;cnt.textContent=n+(n===1?' story':' stories')}));
-const st=document.getElementById('sticky');new IntersectionObserver(es=>es.forEach(e=>st.classList.toggle('hide',e.isIntersecting)),{threshold:0.1}).observe(document.querySelector('.ask'));
+// Filter (custom code: reads data-type; without it every story shows)
+const bs=[...document.querySelectorAll('.p-filter button')],its=[...document.querySelectorAll('.p-it')];
+bs.forEach(b=>b.addEventListener('click',()=>{bs.forEach(x=>x.classList.toggle('on',x===b));const f=b.dataset.f;its.forEach(i=>i.classList.toggle('hide',!(f==='all'||i.dataset.type===f)))}));
+const st=document.getElementById('sticky');new IntersectionObserver(es=>es.forEach(e=>st.classList.toggle('hide',e.isIntersecting)),{threshold:0.1}).observe(document.querySelector('.p-ask'));
 </script>
 <script>(()=>{const n=document.querySelector('.nav');addEventListener('scroll',()=>n.classList.toggle('scrolled',scrollY>10),{passive:true})})()</script>
 </body>
