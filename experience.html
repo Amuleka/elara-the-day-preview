@@ -13,7 +13,7 @@
 :root{--bg:#F7F5F0; --acc:#A47B33; --tint:#EDE4D3; --gold:#F1E7D2;--alt:#EEE7DB;--ink:#3E2C1F;--deep:#362418;--mid:#8C7464;--soft:#AB988F;--pill:#DBD4CB;--rule:#cfc5b8;--sans:'Manrope',system-ui,sans-serif;--serif:'Playfair Display',Georgia,serif}
 *{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
-body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums;overflow-x:hidden}
 img{display:block;width:100%;height:100%;object-fit:cover}
 a{color:inherit}
 .it{font-family:var(--serif);font-style:italic;font-weight:400}
@@ -241,10 +241,12 @@ footer a{text-decoration:none}
 .v-step .ph.p{max-width:500px;aspect-ratio:4/5;justify-self:end}
 .v-step.flip .ph.p{justify-self:start}
 .v-step .ph.l{aspect-ratio:3/2}
+.v-step.wide{grid-template-columns:1.5fr 1fr;gap:90px;margin-bottom:170px}
+.v-note{max-width:440px}
 .v-wide{margin:0 0 0;height:640px}
 .v-wide img{object-position:50% 40%}
-.v-below{display:grid;grid-template-columns:1fr 1fr;gap:110px;margin:56px 0 200px;align-items:end}
-.v-below .v-note{align-self:end}
+.v-below{display:grid;grid-template-columns:1fr 1fr;gap:110px;margin:90px 0 200px;align-items:center}
+.v-below .ph{aspect-ratio:3/2}
 .v-price{background:var(--tint);padding:170px 0 170px}
 .v-price .big{text-align:center}
 .v-price .from{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mid)}
@@ -299,7 +301,7 @@ footer a{text-decoration:none}
   .v-num{font-size:110px;margin-bottom:14px}
   .v-ct{font-size:28px}
   .v-note{font-size:16px}
-  .v-step,.v-below{grid-template-columns:1fr;gap:28px;margin-bottom:110px}
+  .v-step,.v-step.wide,.v-below{grid-template-columns:1fr;gap:28px;margin-bottom:110px}
   .v-step.flip .ph{order:0}
   .v-step .ph.p{max-width:none;justify-self:stretch}
   .v-wide{height:auto;aspect-ratio:4/5}
@@ -363,7 +365,7 @@ footer a{text-decoration:none}
       <div style="justify-self:end"><span class="v-num">02</span><span class="v-time">Within a week</span><span class="v-ct">A conversation</span><p class="v-note">Your people, your venue, <span class="it">what matters most.</span></p></div>
     </div>
 
-    <div class="v-step rv">
+    <div class="v-step wide rv">
       <div class="ph l card"><img src="img/A91A7556.jpg" alt="Eric buttoning his vest among the pines" loading="lazy" style="object-position:50% 30%"></div>
       <div><span class="v-num">03</span><span class="v-time">Six weeks before</span><span class="v-ct">The plan</span><p class="v-note">The day shaped around <span class="it">the best light.</span></p></div>
     </div>
@@ -372,13 +374,13 @@ footer a{text-decoration:none}
   <div class="v-wide card rv"><img src="img/3U2A4160.jpg" alt="The ceremony among tall pines, guests seated on both sides" loading="lazy"></div>
   <div class="wrap">
     <div class="v-below">
-      <div><span class="v-num">04</span><span class="v-time">The day</span><span class="v-ct">Present, not posed</span></div>
-      <p class="v-note rv">Room to simply <span class="it">be together.</span></p>
+      <div><span class="v-num">04</span><span class="v-time">The day</span><span class="v-ct">Present, not posed</span><p class="v-note">I stay close for the vows, <span class="it">then give you room to be together.</span></p></div>
+      <div class="ph l card rv"><img src="img/A91A8403.jpg" alt="Anna and Eric holding hands during the vows, in black and white" loading="lazy"></div>
     </div>
 
-    <div class="v-step flip rv">
+    <div class="v-step wide rv">
       <div class="ph l card"><img src="img/A91A8559.jpg" alt="Anna and Eric kissing on the dock" loading="lazy"></div>
-      <div style="justify-self:end"><span class="v-num">05</span><span class="v-time">Six weeks after</span><span class="v-ct">The gallery</span><p class="v-note">First favourites in days. <span class="it">Everything in six weeks.</span></p></div>
+      <div><span class="v-num">05</span><span class="v-time">Six weeks after</span><span class="v-ct">The gallery</span><p class="v-note">First favourites in days. <span class="it">Everything in six weeks.</span></p></div>
     </div>
   </div>
 </section>
