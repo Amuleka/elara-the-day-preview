@@ -170,6 +170,25 @@ footer.ft{background:var(--deep);color:var(--bg);padding:0;overflow:hidden}
   .ft-mark{font-size:21vw;margin-top:80px}
   .ft-legal{flex-direction:column;gap:8px;padding:26px 20px 110px;text-align:center;align-items:center}
 }
+
+/* Mobile menu (opens from the burger) */
+.burger{cursor:pointer}
+.mm{position:fixed;inset:0;z-index:90;background:var(--deep);color:var(--bg);display:flex;flex-direction:column;padding:0 20px 22px;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility .35s}
+.mm.open{opacity:1;visibility:visible}
+.mm-top{height:64px;display:flex;align-items:center;justify-content:space-between;flex:none}
+.mm-top .logo{color:var(--bg);font-size:13px;letter-spacing:.34em}
+.mm-x{width:22px;height:22px;position:relative;border:0;background:none;cursor:pointer}
+.mm-x i{position:absolute;left:0;right:0;top:10px;height:1.5px;background:var(--bg)}
+.mm-x i:first-child{transform:rotate(45deg)}.mm-x i:last-child{transform:rotate(-45deg)}
+.mm-nav{margin:auto 0;display:flex;flex-direction:column;padding:28px 0}
+.mm-nav a{font-family:var(--serif);font-weight:400;font-size:44px;line-height:1.2;letter-spacing:-.02em;color:var(--bg);text-decoration:none}
+.mm-nav a.on{font-style:italic;color:#C9A15A}
+.mm-cta{display:flex;justify-content:space-between;align-items:center;height:56px;padding:0 20px;background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;flex:none}
+.mm-cta span{font-family:var(--serif);font-style:italic;text-transform:none;letter-spacing:0;font-size:15px;font-weight:400;color:var(--mid)}
+.mm-foot{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:#C9A15A;flex:none}
+.mm-foot a{color:var(--bg);text-decoration:none;border-bottom:1px solid #C9A15A;padding-bottom:2px}
+body.mm-lock{overflow:hidden}
+@media (min-width:821px){.mm{display:none}}
 </style>
 </head>
 <body>
@@ -178,12 +197,19 @@ footer.ft{background:var(--deep);color:var(--bg);padding:0;overflow:hidden}
   <div class="navcard">
     <a class="logo" href="index.html">Elara Rose</a>
     <nav class="links">
-      <a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="experience.html">Investment</a><a href="locations/park-city.html">Locations</a><a href="#">Journal</a>
+      <a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="experience.html">Investment</a><a href="locations/park-city.html">Locations</a><a href="journal.html">Journal</a>
       <a class="btn" href="inquire.html">Inquire</a>
     </nav>
     <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
   </div>
 </header>
+<div class="mm" id="mm" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+  <div class="mm-top"><a class="logo" href="index.html">Elara Rose</a><button class="mm-x" aria-label="Close menu"><i></i><i></i></button></div>
+  <nav class="mm-nav" aria-label="Mobile"><a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="experience.html">Investment</a><a href="locations/park-city.html">Locations</a><a href="journal.html">Journal</a><a href="kind-words.html">Kind words</a></nav>
+  <a class="mm-cta" href="inquire.html">Inquire <span>Now booking 2027 · 2028</span></a>
+  <div class="mm-foot"><span>Follow along</span><a href="https://www.instagram.com/" target="_blank" rel="noopener">@elararose</a></div>
+</div>
+
 
 <!-- Inquire: one photo, one letter -->
 <section class="q" id="top">
@@ -213,14 +239,14 @@ footer.ft{background:var(--deep);color:var(--bg);padding:0;overflow:hidden}
 </section>
 
 <footer id="footer" class="ft">
-  <div class="ft-strip"><a href="#" aria-label="Instagram"><img src="img/A91A7735.jpg" alt="" loading="lazy" style="object-position:82% 40%"></a><a href="#" aria-label="Instagram"><img src="img/A91A7724.jpg" alt="" loading="lazy" style="object-position:50% 45%"></a><a href="#" aria-label="Instagram"><img src="img/A91A8601.jpg" alt="" loading="lazy" style="object-position:50% 30%"></a><a href="#" aria-label="Instagram"><img src="img/A91A9053.jpg" alt="" loading="lazy" style="object-position:50% 55%"></a><a href="#" aria-label="Instagram"><img src="img/A91A9247.jpg" alt="" loading="lazy" style="object-position:50% 50%"></a><a href="#" aria-label="Instagram"><img src="img/A91A7556.jpg" alt="" loading="lazy" style="object-position:50% 30%"></a></div>
-  <div class="ft-ig"><span>Follow along</span><a href="#">@elararose</a></div>
+  <div class="ft-strip"><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/A91A7735.jpg" alt="" loading="lazy" style="object-position:82% 40%"></a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/A91A7724.jpg" alt="" loading="lazy" style="object-position:50% 45%"></a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/A91A8601.jpg" alt="" loading="lazy" style="object-position:50% 30%"></a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/A91A9053.jpg" alt="" loading="lazy" style="object-position:50% 55%"></a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/A91A9247.jpg" alt="" loading="lazy" style="object-position:50% 50%"></a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/A91A7556.jpg" alt="" loading="lazy" style="object-position:50% 30%"></a></div>
+  <div class="ft-ig"><span>Follow along</span><a href="https://www.instagram.com/" target="_blank" rel="noopener">@elararose</a></div>
   <div class="ft-main">
-    <nav class="ft-nav" aria-label="Footer"><a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="experience.html">Investment</a><a href="locations/park-city.html">Locations</a><a href="#">Journal</a><a href="inquire.html">Inquire</a></nav>
+    <nav class="ft-nav" aria-label="Footer"><a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="experience.html">Investment</a><a href="kind-words.html">Kind words</a><a href="locations/park-city.html">Locations</a><a href="journal.html">Journal</a><a href="inquire.html">Inquire</a></nav>
     <p class="ft-places"><span>Salt Lake City</span><a href="locations/park-city.html">Park City &amp; Deer Valley</a><span>Sundance &amp; Provo</span><span>Moab &amp; Southern Utah</span><span>Destination</span></p>
     <span class="ft-mark" aria-hidden="true">Elara <i>Rose</i></span>
   </div>
-  <div class="ft-legal"><span>© Elara Rose 2027 · Demo photos by Gabrielle</span><span><a href="#">Terms</a> · <a href="#">Privacy</a></span></div>
+  <div class="ft-legal"><span>© Elara Rose 2027 · Demo photos by Gabrielle</span><span><a href="legal.html#terms">Terms</a> · <a href="legal.html#privacy">Privacy</a></span></div>
 </footer>
 
 <script>
@@ -229,5 +255,6 @@ document.querySelectorAll('.rv').forEach(el=>io.observe(el));
 document.getElementById('letter').addEventListener('submit',e=>{e.preventDefault();location.href='thank-you.html'});
 </script>
 <script>(()=>{const n=document.querySelector('.nav');addEventListener('scroll',()=>n.classList.toggle('scrolled',scrollY>10),{passive:true})})()</script>
+<script>(()=>{const m=document.getElementById('mm'),b=document.querySelector('.burger');if(!m||!b)return;const set=o=>{m.classList.toggle('open',o);m.setAttribute('aria-hidden',String(!o));document.body.classList.toggle('mm-lock',o);b.setAttribute('aria-expanded',String(o))};b.setAttribute('aria-controls','mm');b.setAttribute('aria-expanded','false');b.addEventListener('click',()=>set(true));m.querySelector('.mm-x').addEventListener('click',()=>set(false));m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));addEventListener('keydown',e=>{if(e.key==='Escape')set(false)})})()</script>
 </body>
 </html>

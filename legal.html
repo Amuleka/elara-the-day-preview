@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta name="robots" content="noindex, nofollow">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy & terms · Elara Rose (preview)</title>
+<meta name="description" content="Privacy, cookies and terms of use for the Elara Rose website.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#F7F5F0; --acc:#A47B33; --tint:#EDE4D3; --gold:#F1E7D2;--alt:#EEE7DB;--ink:#3E2C1F;--deep:#362418;--mid:#8C7464;--soft:#AB988F;--pill:#DBD4CB;--rule:#cfc5b8;--sans:'Manrope',system-ui,sans-serif;--serif:'Playfair Display',Georgia,serif}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--ink);font-family:var(--sans);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;font-variant-numeric:lining-nums;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit}
+.it{font-family:var(--serif);font-style:italic;font-weight:400}
+.label{font-size:11px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mid)}
+.ulink{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;text-decoration:none;border-bottom:1px solid var(--acc);padding-bottom:4px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px}
+.card{border-radius:0;overflow:hidden}
+.cap{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;font-weight:500;color:var(--soft);margin-top:10px}
+
+/* nav (Elara original) */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;background:var(--bg);height:72px;border-bottom:1px solid transparent;transition:border-color .3s}
+.nav.scrolled{border-bottom-color:var(--rule)}
+.navcard{height:72px;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.logo{font-family:var(--sans);font-weight:300;font-size:15px;letter-spacing:.42em;text-transform:uppercase;text-decoration:none;color:var(--ink)}
+.links{display:flex;align-items:center;gap:26px;font-size:14px}
+.links a{text-decoration:none}.links a.on{border-bottom:1px solid var(--ink)}
+.btn{color:var(--ink)!important;border-bottom:1px solid var(--ink);padding:0 0 3px;font-weight:600;text-decoration:none}
+.burger{display:none}
+
+.sticky{display:none}
+.v-close{background:var(--deep);color:var(--bg);text-align:center;padding:170px 40px}
+.v-close .label{color:#C9A15A}
+.v-close h2{font-weight:500;font-size:96px;line-height:.98;letter-spacing:-.04em;margin-top:22px}
+.v-close h2 i{font-family:var(--serif);font-weight:400;letter-spacing:0}
+.v-close p{color:#cdbfb2;margin-top:24px;font-size:17px}
+.v-close a{display:inline-block;margin-top:36px;background:var(--bg);color:var(--ink);text-decoration:none;padding:15px 28px;font-weight:600;font-size:14px;letter-spacing:.06em}
+@media (max-width:820px){
+  .wrap{padding:0 20px}
+  .nav{height:64px}
+  .navcard{width:100%;max-width:100%;height:64px;border-radius:0;padding:0 20px}
+  .links{display:none}.logo{font-size:13px;letter-spacing:.34em}
+  .burger{display:block;width:22px;height:14px;position:relative;border:0;background:none}
+  .burger i{position:absolute;left:0;right:0;height:1.5px;background:var(--ink)}
+  .burger i:nth-child(1){top:0}.burger i:nth-child(2){top:6px}.burger i:nth-child(3){top:12px}
+  .v-close{padding:100px 22px}
+  .v-close h2{font-size:56px}
+  .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--ink);color:var(--bg);border-radius:0;height:52px;align-items:center;justify-content:space-between;padding:0 20px;text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;border:1px solid rgba(243,240,233,.15);transition:transform .3s}
+  .sticky span{font-family:var(--serif);font-style:italic;text-transform:none;letter-spacing:0;font-size:15px;font-weight:400;color:#DBD4CB}
+  .sticky.hide{transform:translateY(90px)}
+}
+@media (prefers-reduced-motion:no-preference){.rv{opacity:0;transition:opacity .6s ease}.rv.in{opacity:1}}
+
+/* Privacy and terms: a quiet reading page */
+.lg{padding:160px 0 150px}
+.lg .g{display:grid;grid-template-columns:260px 1fr;gap:100px;align-items:start}
+.lg aside{position:sticky;top:120px}
+.lg aside a{display:block;padding:12px 0;border-bottom:1px solid var(--rule);font-family:var(--serif);font-style:italic;font-size:20px;color:var(--ink);text-decoration:none}
+.lg aside a:first-of-type{border-top:1px solid var(--rule);margin-top:20px}
+.lg h1{font-family:var(--serif);font-weight:400;font-size:84px;line-height:1;letter-spacing:-.035em}
+.lg h1 i{color:var(--acc)}
+.lg .upd{margin-top:22px;font-size:14px;color:var(--mid)}
+.lg article{max-width:680px;font-size:17px;line-height:1.8;color:#3a2a1e}
+.lg h2{font-family:var(--serif);font-weight:400;font-size:36px;letter-spacing:-.02em;color:var(--ink);margin:80px 0 18px;scroll-margin-top:110px}
+.lg h3{font-size:12px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;color:var(--ink);margin:34px 0 10px}
+.lg p{text-wrap:pretty}
+.lg p+p{margin-top:1em}
+.lg a{color:var(--ink);text-decoration-color:var(--acc);text-underline-offset:4px}
+@media (max-width:820px){
+  .lg{padding:110px 0 100px}
+  .lg .g{grid-template-columns:1fr;gap:40px}
+  .lg aside{position:static}
+  .lg h1{font-size:50px}
+  .lg h2{font-size:30px;margin-top:60px}
+}
+
+/* Footer v2 · photo strip + name mark */
+footer.ft{background:var(--deep);color:var(--bg);padding:0;overflow:hidden}
+.ft-strip{display:grid;grid-template-columns:repeat(6,1fr)}
+.ft-strip a{display:block;aspect-ratio:1/1;overflow:hidden}
+.ft-strip img{width:100%;height:100%;object-fit:cover;transition:transform .9s ease}
+.ft-strip a:hover img{transform:scale(1.04)}
+.ft-ig{display:flex;justify-content:space-between;align-items:baseline;padding:26px 40px 0;font-size:11px;letter-spacing:.22em;text-transform:uppercase;font-weight:500;color:#C9A15A}
+.ft-ig a{color:var(--bg);text-decoration:none;border-bottom:1px solid #C9A15A;padding-bottom:3px}
+.ft-main{text-align:center;padding:110px 40px 0}
+.ft-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:12px 38px;font-size:12px;letter-spacing:.22em;text-transform:uppercase;font-weight:500}
+.ft-nav a{color:var(--bg);text-decoration:none}
+.ft-nav a:hover{color:#C9A15A}
+.ft-places{display:flex;justify-content:center;flex-wrap:wrap;gap:6px 28px;margin-top:26px;font-family:var(--serif);font-style:italic;font-size:19px;color:rgba(247,245,240,.62)}
+.ft-places a{color:inherit;text-decoration:none}.ft-places a:hover{color:var(--bg)}
+.ft-mark{display:block;font-family:var(--serif);font-weight:400;font-size:clamp(84px,17.5vw,268px);line-height:.78;letter-spacing:-.035em;white-space:nowrap;margin:110px 0 0;color:var(--bg)}
+.ft-mark i{font-style:italic}
+.ft-legal{display:flex;justify-content:space-between;padding:34px 40px 32px;margin-top:40px;border-top:1px solid rgba(247,245,240,.14);font-size:12px;color:rgba(247,245,240,.5)}
+.ft-legal a{color:inherit;text-decoration:none}
+@media (max-width:820px){
+  .ft-strip{grid-template-columns:repeat(3,1fr)}
+  .ft-ig{padding:20px 20px 0;font-size:10px;letter-spacing:.16em}
+  .ft-main{padding:80px 20px 0}
+  .ft-nav{gap:14px 24px;font-size:11px}
+  .ft-places{font-size:17px;gap:4px 18px}
+  .ft-mark{font-size:21vw;margin-top:80px}
+  .ft-legal{flex-direction:column;gap:8px;padding:26px 20px 110px;text-align:center;align-items:center}
+}
+
+/* Mobile menu (opens from the burger) */
+.burger{cursor:pointer}
+.mm{position:fixed;inset:0;z-index:90;background:var(--deep);color:var(--bg);display:flex;flex-direction:column;padding:0 20px 22px;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility .35s}
+.mm.open{opacity:1;visibility:visible}
+.mm-top{height:64px;display:flex;align-items:center;justify-content:space-between;flex:none}
+.mm-top .logo{color:var(--bg);font-size:13px;letter-spacing:.34em}
+.mm-x{width:22px;height:22px;position:relative;border:0;background:none;cursor:pointer}
+.mm-x i{position:absolute;left:0;right:0;top:10px;height:1.5px;background:var(--bg)}
+.mm-x i:first-child{transform:rotate(45deg)}.mm-x i:last-child{transform:rotate(-45deg)}
+.mm-nav{margin:auto 0;display:flex;flex-direction:column;padding:28px 0}
+.mm-nav a{font-family:var(--serif);font-weight:400;font-size:44px;line-height:1.2;letter-spacing:-.02em;color:var(--bg);text-decoration:none}
+.mm-nav a.on{font-style:italic;color:#C9A15A}
+.mm-cta{display:flex;justify-content:space-between;align-items:center;height:56px;padding:0 20px;background:var(--bg);color:var(--ink);text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;flex:none}
+.mm-cta span{font-family:var(--serif);font-style:italic;text-transform:none;letter-spacing:0;font-size:15px;font-weight:400;color:var(--mid)}
+.mm-foot{display:flex;justify-content:space-between;align-items:baseline;margin-top:18px;font-size:10px;letter-spacing:.2em;text-transform:uppercase;font-weight:500;color:#C9A15A;flex:none}
+.mm-foot a{color:var(--bg);text-decoration:none;border-bottom:1px solid #C9A15A;padding-bottom:2px}
+body.mm-lock{overflow:hidden}
+@media (min-width:821px){.mm{display:none}}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="navcard">
+    <a class="logo" href="index.html">Elara Rose</a>
+    <nav class="links">
+      <a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="experience.html">Investment</a><a href="locations/park-city.html">Locations</a><a href="journal.html">Journal</a>
+      <a class="btn" href="inquire.html">Inquire</a>
+    </nav>
+    <button class="burger" aria-label="Menu"><i></i><i></i><i></i></button>
+  </div>
+</header>
+<div class="mm" id="mm" role="dialog" aria-modal="true" aria-label="Menu" aria-hidden="true">
+  <div class="mm-top"><a class="logo" href="index.html">Elara Rose</a><button class="mm-x" aria-label="Close menu"><i></i><i></i></button></div>
+  <nav class="mm-nav" aria-label="Mobile"><a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="experience.html">Investment</a><a href="locations/park-city.html">Locations</a><a href="journal.html">Journal</a><a href="kind-words.html">Kind words</a></nav>
+  <a class="mm-cta" href="inquire.html">Inquire <span>Now booking 2027 · 2028</span></a>
+  <div class="mm-foot"><span>Follow along</span><a href="https://www.instagram.com/" target="_blank" rel="noopener">@elararose</a></div>
+</div>
+
+<section class="lg" id="top">
+  <div class="wrap g">
+    <aside><span class="label">On this page</span><a href="#privacy">Privacy</a><a href="#cookies">Cookies</a><a href="#terms">Terms of use</a></aside>
+    <article>
+      <h1>Privacy <i>&amp;&nbsp;terms</i></h1>
+      <p class="upd">Plainly written. If anything is unclear, ask me and I will answer&nbsp;personally.</p>
+
+      <h2 id="privacy">Privacy</h2>
+      <h3>What I collect</h3>
+      <p>When you send an inquiry, I receive what you write in the form: your names, email, wedding date, venue and anything you tell me about your day. I do not ask for anything I do not need to reply.</p>
+      <h3>How I use it</h3>
+      <p>Only to answer you, plan your wedding with you, and deliver your photographs. I never sell your details, and I never add you to a mailing list without asking.</p>
+      <h3>How long I keep it</h3>
+      <p>For as long as we work together, and for the period the law asks me to keep business records after that. You can ask me to delete your details at any time.</p>
+
+      <h2 id="cookies">Cookies</h2>
+      <p>This site uses a small number of cookies to load fonts and to understand, in total, how many people visit. No cookie here is used to follow you around the internet.</p>
+
+      <h2 id="terms">Terms of use</h2>
+      <h3>The photographs</h3>
+      <p>Every photograph on this site belongs to the photographer and is shared with the permission of the couples in it. Please do not copy, edit or reuse them without asking first.</p>
+      <h3>The words</h3>
+      <p>Journal posts may be quoted with a link back. Planning notes are general advice and not a substitute for your own planner or venue.</p>
+      <h3>Contact</h3>
+      <p>Questions about any of this? <a href="inquire.html">Write to me</a> and I will reply within 24&nbsp;hours.</p>
+    </article>
+  </div>
+</section>
+
+<footer id="footer" class="ft">
+  <div class="ft-strip"><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/A91A7735.jpg" alt="" loading="lazy" style="object-position:82% 40%"></a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/A91A7724.jpg" alt="" loading="lazy" style="object-position:50% 45%"></a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/A91A8601.jpg" alt="" loading="lazy" style="object-position:50% 30%"></a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/A91A9053.jpg" alt="" loading="lazy" style="object-position:50% 55%"></a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/A91A9247.jpg" alt="" loading="lazy" style="object-position:50% 50%"></a><a href="https://www.instagram.com/" target="_blank" rel="noopener" aria-label="Instagram"><img src="img/A91A7556.jpg" alt="" loading="lazy" style="object-position:50% 30%"></a></div>
+  <div class="ft-ig"><span>Follow along</span><a href="https://www.instagram.com/" target="_blank" rel="noopener">@elararose</a></div>
+  <div class="ft-main">
+    <nav class="ft-nav" aria-label="Footer"><a href="about.html">About</a><a href="portfolio.html">Portfolio</a><a href="experience.html">Investment</a><a href="kind-words.html">Kind words</a><a href="locations/park-city.html">Locations</a><a href="journal.html">Journal</a><a href="inquire.html">Inquire</a></nav>
+    <p class="ft-places"><span>Salt Lake City</span><a href="locations/park-city.html">Park City &amp; Deer Valley</a><span>Sundance &amp; Provo</span><span>Moab &amp; Southern Utah</span><span>Destination</span></p>
+    <span class="ft-mark" aria-hidden="true">Elara <i>Rose</i></span>
+  </div>
+  <div class="ft-legal"><span>© Elara Rose 2027 · Demo photos by Gabrielle</span><span><a href="legal.html#terms">Terms</a> · <a href="legal.html#privacy">Privacy</a></span></div>
+</footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+
+</script>
+<script>(()=>{const n=document.querySelector('.nav');addEventListener('scroll',()=>n.classList.toggle('scrolled',scrollY>10),{passive:true})})()</script>
+<script>(()=>{const m=document.getElementById('mm'),b=document.querySelector('.burger');if(!m||!b)return;const set=o=>{m.classList.toggle('open',o);m.setAttribute('aria-hidden',String(!o));document.body.classList.toggle('mm-lock',o);b.setAttribute('aria-expanded',String(o))};b.setAttribute('aria-controls','mm');b.setAttribute('aria-expanded','false');b.addEventListener('click',()=>set(true));m.querySelector('.mm-x').addEventListener('click',()=>set(false));m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>set(false)));addEventListener('keydown',e=>{if(e.key==='Escape')set(false)})})()</script>
+</body>
+</html>
