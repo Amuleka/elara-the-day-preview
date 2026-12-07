@@ -36,15 +36,17 @@ a{color:inherit}
 
 
 
-/* opening: centred, quiet */
-.open{padding:210px 0 0;text-align:center}
-h1{font-family:var(--serif);font-weight:400;font-size:112px;line-height:.95;letter-spacing:-.03em;margin-top:26px}
-h1 i{display:block;font-size:.42em;letter-spacing:-.005em;color:var(--mid);margin-top:18px}
-.open p.lede{font-size:21px;line-height:1.6;max-width:640px;margin:44px auto 0;letter-spacing:-.005em}
-.open p.facts{font-family:var(--serif);font-style:italic;font-size:19px;line-height:1.6;color:var(--mid);max-width:600px;margin:26px auto 0}
+/* opening: guidebook cover. Title first, dek beside it */
+.open{padding:160px 0 0}
+.open .wrap{display:grid;grid-template-columns:7fr 5fr;column-gap:80px;align-items:end}
+h1{font-family:var(--serif);font-weight:400;font-size:176px;line-height:.86;letter-spacing:-.04em;margin-top:24px;white-space:nowrap}
+h1 i{display:block;font-size:.24em;line-height:1.15;letter-spacing:-.01em;color:var(--mid);margin-top:28px;white-space:normal}
+.open .dek{border-top:1px solid var(--rule);padding-top:26px;margin-bottom:8px}
+.open p.lede{font-size:20px;line-height:1.6;letter-spacing:-.005em;text-wrap:balance}
+.open p.facts{font-family:var(--serif);font-style:italic;font-size:18px;line-height:1.6;color:var(--mid);margin-top:16px;text-wrap:pretty}
 
 /* gallery: prints of varied size on one line */
-.prints{display:flex;justify-content:center;align-items:center;gap:28px;margin-top:110px;padding:0 20px}
+.prints{display:flex;justify-content:center;align-items:center;gap:28px;margin-top:84px;padding:0 20px}
 .prints figure{margin:0}
 .prints .a{width:19%}.prints .b{width:24%}.prints .c{width:17%}.prints .d{width:21%}
 .prints img{border-radius:0}
@@ -135,12 +137,16 @@ footer a{text-decoration:none}
   .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:60;background:var(--ink);color:var(--bg);border-radius:0;height:52px;align-items:center;justify-content:space-between;padding:0 20px;text-decoration:none;font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;border:1px solid rgba(243,240,233,.15);transition:transform .3s}
   .sticky span{font-family:var(--serif);font-style:italic;text-transform:none;letter-spacing:0;font-size:15px;font-weight:400;color:#DBD4CB}
   .sticky.hide{transform:translateY(90px)}
-  .open{padding:140px 0 0}
-  h1{font-size:64px}
-  .open p.lede{font-size:18px;margin-top:30px}
-  .open p.facts{font-size:17px}
-  .prints{flex-wrap:wrap;gap:14px;margin-top:60px}
-  .prints .a,.prints .b{width:44%}.prints .c,.prints .d{width:44%}
+  .open{padding:120px 0 0}
+  .open .wrap{grid-template-columns:1fr}
+  h1{font-size:88px;margin-top:18px}
+  h1 i{font-size:.33em;margin-top:18px}
+  .open .dek{margin-top:34px;padding-top:22px}
+  .open p.lede{font-size:18px}
+  .open p.facts{font-size:16.5px;margin-top:12px}
+  .prints{flex-wrap:wrap;gap:14px;margin-top:48px;padding:0 20px;align-items:flex-start}
+  .prints .a,.prints .b,.prints .c,.prints .d{width:calc(50% - 7px)}
+  .prints .b,.prints .d{margin-top:32px}
   .light{grid-template-columns:1fr;margin-top:100px}
   .light .pin{position:relative;top:auto;aspect-ratio:3/2}
   .light .txt{padding:60px 20px 0}
@@ -221,10 +227,14 @@ footer.ft{background:var(--deep);color:var(--bg);padding:0;overflow:hidden}
 <!-- Location: Park City. Template: duplicate for each place. -->
 <section class="open" id="open">
   <div class="wrap">
-    <span class="label">Where I photograph · Park City &amp; Deer Valley, Utah</span>
-    <h1>Park City<i>A guide to marrying in the mountains</i></h1>
-    <p class="lede">Mountain light is fast and generous. <span class="it">Plan around it.</span></p>
-    <p class="facts">Seven thousand feet up, about forty minutes from Salt Lake City’s airport. At its best from June to October, and again in January, under snow.</p>
+    <div class="head">
+      <span class="label">Where I photograph · Utah</span>
+      <h1>Park City<i>A guide to marrying in the&nbsp;mountains</i></h1>
+    </div>
+    <div class="dek">
+      <p class="lede">Mountain light is fast and generous. <span class="it">Plan around&nbsp;it.</span></p>
+      <p class="facts">Seven thousand feet up, forty minutes from Salt Lake City’s airport. At its best from June to October, and again in January, under&nbsp;snow.</p>
+    </div>
   </div>
   <div class="prints rv">
     <figure class="a"><img src="../img/A91A7603.jpg" alt="A bride looking back on a balcony among pines" loading="lazy" style="object-position:50% 25%"></figure>
