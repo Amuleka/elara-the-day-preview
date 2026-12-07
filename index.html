@@ -10,7 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
 <style>
 :root{
-  --bg:#F7F5F0; --alt:#EEE7DB; --ink:#3E2C1F; --deep:#362418; --mid:#8C7464; --soft:#AB988F; --pill:#DBD4CB; --rule:#cfc5b8;
+  --bg:#F7F5F0; --acc:#A47B33; --tint:#EDE4D3; --gold:#F1E7D2; --alt:#EEE7DB; --ink:#3E2C1F; --deep:#362418; --mid:#8C7464; --soft:#AB988F; --pill:#DBD4CB; --rule:#cfc5b8;
   --sans:'Manrope',system-ui,sans-serif; --serif:'Playfair Display',Georgia,serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
@@ -23,7 +23,16 @@ a{color:inherit}
 .cap{font-size:11px;letter-spacing:.14em;text-transform:uppercase;font-weight:500;color:var(--mid);margin-top:14px}
 .cap b{font-weight:600;color:var(--ink)}
 .cap .fr{color:var(--soft)}
-.ulink{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;text-decoration:none;border-bottom:1px solid currentColor;padding-bottom:4px}
+.ulink{display:inline-block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;text-decoration:none;border-bottom:1px solid var(--acc);padding-bottom:4px}
+/* section openers: label, short accent rule, title */
+.opener{text-align:center;margin-bottom:64px}
+.opener .label{display:block}
+.opener .rule{display:block;width:44px;height:1px;background:var(--acc);margin:18px auto 22px}
+.opener h2{font-weight:400;font-size:48px;line-height:1.1;letter-spacing:-.03em}
+/* bands */
+.band-tint{background:var(--tint)}
+.band-gold{background:var(--gold)}
+.hair{border:0;border-top:1px solid var(--rule);max-width:1200px;margin:0 auto}
 .wrap{max-width:1200px;margin:0 auto;padding:0 40px}
 .card{border-radius:0;overflow:hidden}
 
@@ -48,16 +57,17 @@ a{color:inherit}
 
 /* manifesto */
 .manifesto{padding:200px 40px 220px;text-align:center}
-.manifesto .line{font-family:var(--serif);font-weight:400;font-size:64px;line-height:1.05;letter-spacing:-.02em;margin-bottom:44px}
+.manifesto .line{font-family:var(--serif);font-weight:400;font-size:64px;line-height:1.05;letter-spacing:-.02em}
+.manifesto .line::after{content:"";display:block;width:44px;height:1px;background:var(--acc);margin:36px auto 40px}
 .manifesto .line i{font-style:italic}
 .manifesto p{max-width:720px;margin:0 auto;font-size:30px;line-height:1.3;font-weight:400;letter-spacing:-.015em}
 .manifesto .label{display:block;margin-bottom:34px}
-.proof{margin:70px auto 0;padding-top:34px;border-top:1px solid var(--rule);max-width:520px}
+.proof{margin:56px auto 0;max-width:520px}
 .proof p{font-size:19px!important;line-height:1.4!important;letter-spacing:0!important;margin-bottom:12px!important}
 .proof .label{margin:0!important}
 
 /* chapter heads */
-.num{font-family:var(--serif);font-style:italic;font-size:200px;line-height:.8;color:var(--soft);display:block;position:relative;z-index:3;user-select:none;margin-bottom:22px;pointer-events:none}
+.num{font-family:var(--serif);font-style:italic;font-size:200px;line-height:.8;color:var(--acc);display:block;position:relative;z-index:3;user-select:none;margin-bottom:22px;pointer-events:none}
 .time{display:block;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--ink)}
 .time em{font-style:normal;color:var(--mid);font-weight:500}
 .ctitle{display:block;font-family:var(--serif);font-style:italic;font-size:34px;line-height:1.15;margin-top:10px}
@@ -83,7 +93,7 @@ a{color:inherit}
 .ch2 .lead{font-family:var(--serif);font-style:italic;font-size:34px;line-height:1.3;max-width:560px}
 
 /* interlude · Rose */
-.inter{padding:0 0 230px}
+.inter{padding:150px 0}
 .inter .box{max-width:640px;margin:0 auto;display:grid;grid-template-columns:240px 1fr;gap:48px;align-items:center}
 .inter .portrait{aspect-ratio:4/5}
 .inter h3{font-weight:400;font-size:26px;line-height:1.25;letter-spacing:-.015em;margin:14px 0 14px}
@@ -102,7 +112,7 @@ a{color:inherit}
 .ch3 .num{margin-left:-6px}
 
 /* IV · golden hour */
-.ch4{padding:0 0 230px}
+.ch4{padding:150px 0 170px}
 .dip{display:grid;grid-template-columns:1fr 300px 1fr;gap:56px;align-items:start}
 .dip .card{aspect-ratio:2/3}
 .dip .a img{object-position:50% 30%}
@@ -110,7 +120,7 @@ a{color:inherit}
 .dip .mid{align-self:center;text-align:center;padding-top:60px}
 .dip .mid .note{margin:24px auto 0}
 .ch5{background:var(--ink);color:var(--bg);padding:130px 0 120px}
-.ch5 .num{color:var(--soft)}
+.ch5 .num{color:#C9A15A}
 .ch5 .time{color:var(--bg)}.ch5 .time em{color:var(--soft)}
 .ch5 .note{color:#e6ddd3;margin-top:0}
 .nhead{display:grid;grid-template-columns:380px 1fr;gap:80px;align-items:end;margin-bottom:70px}
@@ -123,7 +133,7 @@ a{color:inherit}
 .strip figcaption{font-size:10.5px;letter-spacing:.16em;text-transform:uppercase;color:#8f7a6b;margin-top:10px;font-weight:500}
 
 /* after */
-.after{background:var(--alt);padding:130px 0}
+.after{padding:130px 0}
 .sec-head{display:flex;justify-content:space-between;align-items:end;margin-bottom:50px;gap:40px}
 .sec-head h2{font-weight:400;font-size:48px;line-height:1.1;letter-spacing:-.03em}
 .steps{display:grid;grid-template-columns:repeat(4,1fr);gap:40px}
@@ -143,7 +153,8 @@ a{color:inherit}
 .reply b{font-weight:600}
 
 /* index */
-.index{padding:140px 0 120px}
+.index{padding:140px 0 130px}
+.index .more{text-align:center;margin-top:48px}
 .rows{border-top:1px solid var(--rule)}
 .irow{display:grid;grid-template-columns:70px 1.3fr 1.2fr 120px 40px;align-items:center;gap:20px;padding:26px 0;border-bottom:1px solid var(--rule);text-decoration:none}
 .irow .n{font-size:12px;letter-spacing:.18em;color:var(--mid);font-weight:600}
@@ -153,7 +164,7 @@ a{color:inherit}
 .irow .arr{font-size:20px;text-align:right}
 
 /* words */
-.words{padding:20px 0 150px;text-align:center}
+.words{padding:140px 0 150px;text-align:center;background:var(--tint)}
 .words .q{font-family:var(--serif);font-style:italic;font-size:40px;line-height:1.25;max-width:900px;margin:30px auto 0;min-height:160px}
 .words .who{margin-top:30px;font-size:12px;letter-spacing:.2em;text-transform:uppercase;font-weight:600;color:var(--mid)}
 .words .ctrl{margin-top:36px;display:flex;justify-content:center;align-items:center;gap:26px}
@@ -161,7 +172,7 @@ a{color:inherit}
 .counter{font-size:12px;letter-spacing:.24em;font-weight:600;color:var(--mid)}
 
 /* hello, you (letter) */
-.inq{padding:0 20px 20px}
+.inq{padding:0}
 .inqcard{background:var(--deep);color:var(--bg);padding:130px 0}
 .inq .grid{display:grid;grid-template-columns:5fr 7fr;gap:80px}
 .hello{font-size:84px;line-height:.95;font-weight:500;letter-spacing:-.04em}
@@ -241,7 +252,7 @@ footer a{text-decoration:none}
   .ch2 .below .right{padding-top:20px}
   .ch2 .lead{font-size:26px}
   /* interlude */
-  .inter{padding:0 0 100px}
+  .inter{padding:90px 0}
   .inter .box{grid-template-columns:1fr;gap:28px;text-align:center}
   .inter .portrait{width:240px;margin:0 auto}
   /* III */
@@ -251,7 +262,7 @@ footer a{text-decoration:none}
   .ch3 .right{padding-top:30px}
   .ch3 .detail{width:60%;margin:26px 0 0 auto}
   /* IV */
-  .ch4{padding:0 0 100px}
+  .ch4{padding:90px 0 100px}
   .dip{display:flex;flex-direction:column;gap:0}
   .dip .a{width:82%}
   .dip .mid{order:-1;text-align:left;padding:0 0 30px}
@@ -333,7 +344,7 @@ footer a{text-decoration:none}
 <!-- Manifesto -->
 <section class="manifesto" id="day">
   <h2 class="line">One day, <i>told in order.</i></h2>
-  <p class="rv">I photograph weddings the way you’ll remember them years from now: <span class="it">quietly, honestly,</span> and with room for the moments no one planned.</p>
+  <p class="rv">Weddings photographed <span class="it">quietly and honestly,</span> the way you’ll remember them.</p>
   <div class="proof rv"><p>“Calm, invisible, and somehow <span class="it">everywhere at once.</span>”</p><span class="label">Wedding planner · Park City</span></div>
 </section>
 
@@ -346,7 +357,7 @@ footer a{text-decoration:none}
       </div>
       <div class="txt">
         <div class="head"><span class="num">I</span><span class="time">1:30 PM</span><span class="ctitle">Getting ready</span></div>
-        <p class="note body rv">The last quiet hour. Buttons, a window, someone you love close behind you. I stay near enough to see it and far enough that <span class="it">you forget I’m there.</span></p>
+        <p class="note body rv">The last quiet hour, <span class="it">before everything begins.</span></p>
       </div>
     </div>
   </div>
@@ -359,19 +370,19 @@ footer a{text-decoration:none}
     <div class="below">
       <div><span class="num">II</span><span class="time">4:00 PM</span><span class="ctitle">The vows</span></div>
       <div class="right">
-        <p class="lead rv">Tall pines, a microphone, a promise said out loud in front of everyone. Nothing staged, nothing repeated.</p>
+        <p class="lead rv">A promise said out loud, <span class="it">nothing staged.</span></p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- Interlude · Rose -->
-<section class="inter" id="rose">
+<section class="inter band-tint" id="rose">
   <div class="wrap">
     <div class="box rv">
       <div class="portrait card"><img src="stock/rose.jpg" alt="Rose, wedding photographer, holding her camera" loading="lazy"></div>
       <div>
-        <h3>I have spent years learning how to hold <span class="it">the moments that matter.</span></h3>
+        <h3>Hi, I’m Rose. <span class="it">I’ll be the calm one in the room.</span></h3>
         
         <a class="ulink" href="about.html">More about Rose →</a>
       </div>
@@ -390,18 +401,18 @@ footer a{text-decoration:none}
       <div class="right">
         <span class="num">III</span><span class="time">4:45 PM</span><span class="ctitle">The people</span>
         <div class="detail card rv"><img src="img/A91A8636.jpg" alt="Anna's hand and rings resting on Eric's suit" loading="lazy"></div>
-        <p class="note rv">The ones who came early and stayed late. A hand on a shoulder, a kiss on each cheek. <span class="it">These are the frames you keep.</span></p>
+        <p class="note rv">The ones who came early <span class="it">and stayed late.</span></p>
       </div>
     </div>
   </div>
 </section>
 
 <!-- IV · Golden hour (diptych, text between) -->
-<section class="ch4 chap" data-time="6:30 PM">
+<section class="ch4 chap band-gold" data-time="6:30 PM">
   <div class="wrap">
     <div class="dip">
       <div class="a rv"><div class="card"><img src="img/A91A8570.jpg" alt="Anna and Eric kissing under her veil by the lake" loading="lazy"></div></div>
-      <div class="mid"><span class="num">IV</span><span class="time">6:30 PM</span><span class="ctitle">Golden hour</span><p class="note rv">Twenty minutes of low light, slipped away from everyone. The water, the hem of a dress, <span class="it">just the two of you.</span></p></div>
+      <div class="mid"><span class="num">IV</span><span class="time">6:30 PM</span><span class="ctitle">Golden hour</span><p class="note rv">Twenty minutes, <span class="it">just the two of you.</span></p></div>
       <div class="b rv"><div class="card"><img src="img/A91A8746.jpg" alt="Anna turning in her dress on the lakeshore as Eric watches" loading="lazy"></div></div>
     </div>
   </div>
@@ -413,7 +424,7 @@ footer a{text-decoration:none}
     <div class="nhead">
       <div><span class="num">V</span><span class="time">9:30 PM</span><span class="ctitle">The night</span></div>
       <div class="m">
-        <p class="note rv">Strings of light, a crowded floor, and one slow song where the room disappears.</p>
+        <p class="note rv">One slow song <span class="it">where the room disappears.</span></p>
         <a class="ulink" href="stories/anna-eric.html">Read Anna &amp; Eric’s full day →</a>
       </div>
     </div>
@@ -431,7 +442,7 @@ footer a{text-decoration:none}
     <div class="acomp">
       <div><span class="label">After · six weeks later</span><h2>The <span class="it">gallery</span></h2></div>
       <div>
-        <p class="alead rv">Your full gallery within six weeks, and a first look at your favourites within days.</p>
+        <p class="alead rv">Your gallery in six weeks, <span class="it">first favourites in days.</span></p>
         <ol class="stepline"><li><span>(01)</span>The inquiry</li><li><span>(02)</span>A conversation</li><li><span>(03)</span>The day</li><li><span>(04)</span>The gallery</li></ol>
         <a class="ulink" href="experience.html">The experience &amp; investment →</a>
       </div>
@@ -440,25 +451,24 @@ footer a{text-decoration:none}
 </section>
 
 <!-- Index -->
+<div class="wrap"><hr class="hair"></div>
 <section class="index" id="index">
   <div class="wrap">
-    <div class="sec-head">
-      <h2>An index of <span class="it">love stories</span></h2>
-      <a class="ulink" href="portfolio.html">All stories</a>
-    </div>
+    <div class="opener"><span class="label">The portfolio</span><span class="rule"></span><h2>An index of <span class="it">love stories</span></h2></div>
     <div class="rows">
       <a class="irow" href="stories/anna-eric.html"><span class="n">(01)</span><span class="who">Anna &amp; Eric</span><span class="where">In the pines, by the lake · Autumn</span><span class="th"><img src="img/A91A8597.jpg" style="object-position:50% 60%" alt="" loading="lazy"></span><span class="arr">→</span></a>
       <a class="irow" href="#"><span class="n">(02)</span><span class="who">Maya &amp; Sebastian</span><span class="where">Sundance, Utah · Summer</span><span class="th"><img src="stock/confetti.jpg" style="object-position:50% 25%" alt="" loading="lazy"></span><span class="arr">→</span></a>
       <a class="irow" href="#"><span class="n">(03)</span><span class="who">Elena &amp; Marcus</span><span class="where">Paris, France · Spring</span><span class="th"><img src="stock/paris.jpg" alt="" loading="lazy"></span><span class="arr">→</span></a>
-      <a class="irow" href="#"><span class="n">(04)</span><span class="who">Hannah &amp; Luca</span><span class="where">Antelope Island · Autumn</span><span class="th"><img src="stock/fieldwide.jpg" alt="" loading="lazy"></span><span class="arr">→</span></a>
+      <a class="irow" href="#" style="display:none"><span class="n">(04)</span><span class="who">Hannah &amp; Luca</span><span class="where">Antelope Island · Autumn</span><span class="th"><img src="stock/fieldwide.jpg" alt="" loading="lazy"></span><span class="arr">→</span></a>
     </div>
+    <div class="more"><a class="ulink" href="portfolio.html">All stories</a></div>
   </div>
 </section>
 
 <!-- In their words -->
 <section class="words">
   <div class="wrap">
-    <span class="label">In their own words</span>
+    <div class="opener" style="margin-bottom:0"><span class="label">In their own words</span><span class="rule"></span></div>
     <p class="q" id="q">“She made us feel completely at ease from the very first message. The photos look like something out of a film.”</p>
     <p class="who" id="qw">Maya &amp; Sebastian · Sundance</p>
     <div class="ctrl"><button id="prev">Prev</button><span class="counter" id="qc">1 — 5</span><button id="next">Next</button></div>
@@ -472,7 +482,7 @@ footer a{text-decoration:none}
       <div class="grid">
         <div>
           <h2 class="hello">Hello,<span class="it">you</span></h2>
-          <p class="lead">If something here felt like yours, write to me the way you’d tell a friend. I read every letter myself.</p>
+          <p class="lead">Write to me the way you’d tell a friend.</p>
           <span class="avail">Now booking 2027 · 2028</span>
           <p class="from">Wedding collections begin at $5,800<small>Elopements from $3,200 · <a href="experience.html" style="color:inherit">See what’s included →</a></small></p>
         </div>
