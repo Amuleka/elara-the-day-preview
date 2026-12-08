@@ -434,10 +434,10 @@ body.mm-lock{overflow:hidden}
 @supports (transition-timing-function:linear(0,1)){.post{--spring:linear(0,0.027,0.097,0.194,0.308,0.427,0.545,0.655,0.754,0.839,0.911,0.968,1.012,1.044,1.066,1.078,1.083,1.083,1.078,1.071,1.062,1.052,1.042,1.032,1.024,1.016,1.01,1.004,1,0.997,0.995,0.994,0.993,0.993,0.993,0.994,0.995,0.995,0.996,0.997,1)}}
 /* Hover: a short pause, a gentle spring up, a slow, smooth settle back down */
 @media (hover:hover) and (min-width:821px){
-  .cards .pcard{transition:rotate 1.3s var(--settle),translate 1.3s var(--settle),scale 1.3s var(--settle),box-shadow 1.3s var(--settle),transform 1.1s var(--ease-lux),filter 1s ease,opacity .9s ease!important}
-  .cards .pcard:hover{z-index:5;rotate:0deg;translate:0 -16px;scale:1.035;box-shadow:0 38px 64px rgba(54,36,24,.26),0 6px 14px rgba(54,36,24,.13);
-    transition:rotate 1.25s var(--spring) .16s,translate 1.25s var(--spring) .16s,scale 1.25s var(--spring) .16s,box-shadow 1.1s ease .16s,filter 1s ease!important}
-  .cards:has(.pcard:hover) .pcard:not(:hover){filter:saturate(.9) brightness(.98);transition:rotate 1.3s var(--settle),translate 1.3s var(--settle),scale 1.3s var(--settle),box-shadow 1.3s var(--settle),filter 1s ease .3s!important}
+  .cards .pcard{z-index:1;transition:z-index 1.2s linear,rotate 1.3s var(--settle),translate 1.3s var(--settle),scale 1.3s var(--settle),box-shadow 1.3s var(--settle),transform 1.1s var(--ease-lux),filter 1s ease,opacity .9s ease!important}
+  .cards .pcard:hover{z-index:8;rotate:0deg;translate:0 -16px;scale:1.035;box-shadow:0 38px 64px rgba(54,36,24,.26),0 6px 14px rgba(54,36,24,.13);
+    transition:z-index 0s linear .16s,rotate 1.25s var(--spring) .16s,translate 1.25s var(--spring) .16s,scale 1.25s var(--spring) .16s,box-shadow 1.1s ease .16s,filter 1s ease!important}
+  .cards:has(.pcard:hover) .pcard:not(:hover){filter:saturate(.9) brightness(.98);transition:z-index 1.2s linear,rotate 1.3s var(--settle),translate 1.3s var(--settle),scale 1.3s var(--settle),box-shadow 1.3s var(--settle),filter 1s ease .3s!important}
   .pm,.stamp{transition:rotate 1.3s var(--settle),scale 1.3s var(--settle),background-color 1s ease!important}
   .pcard:hover .pm{rotate:-8deg;scale:1.03;transition:rotate 1.4s var(--spring) .24s,scale 1.4s var(--spring) .24s!important}
   .pcard:hover .stamp{background-color:rgba(164,123,51,.14);transition:background-color 1s ease .24s!important}
