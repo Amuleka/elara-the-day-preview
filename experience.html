@@ -336,6 +336,13 @@ footer a{text-decoration:none}
 }
 
 /* Investment v4 · triptych + timeline */
+.i-cover{position:relative;padding:0 8px}
+.i-cover .big{aspect-ratio:21/9}
+.i-cover .big img{object-position:42% 8%}
+.i-cover .small{position:absolute;right:8%;bottom:-140px;width:250px;aspect-ratio:4/5;margin:0;z-index:4;border:10px solid #F3F0E9;box-shadow:0 20px 40px rgba(54,36,24,.25)}
+.i-cover + *{}
+.v-title{position:relative;z-index:3}
+@media (max-width:820px){.i-cover{padding:0}.i-cover .big{aspect-ratio:4/3}.i-cover .small{width:34%;right:12px;bottom:-96px;border-width:6px}}
 .i-tri{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;padding:0 8px}
 .i-tri .ph{aspect-ratio:4/3}
 .i-line{padding:0 0 190px}
@@ -412,7 +419,7 @@ body.mm-lock{overflow:hidden}
 @media (min-width:821px){.mm{display:none}}
 
 /* v5-shared · colour bands (Becca-style) */
-:root{--moss:#4E5240;--mist:#C2A57C}
+:root{--moss:#6E3F31;--mist:#C2A57C}
 html[data-c=olive]{--moss:#5A3E2B;--mist:#C3AE80}
 .band-moss{background-color:var(--moss)!important;background-image:var(--texl)!important;--ink:#F7F5F0;--mid:#D8CFC3;--acc:#E3C68C;--rule:rgba(247,245,240,.25);--soft:#cfc5b8;color:var(--ink)}
 .band-moss .label{color:#E3C68C}
@@ -476,10 +483,9 @@ picture.pc{display:contents}
 <main id="main">
 <section class="v-title" id="top">
   <div class="head"><h1><span class="v-mark">The <i>investment</i></span><span class="v-kick">Utah wedding photography · How it works · What it costs</span></h1></div>
-  <div class="i-tri">
-    <div class="ph card"><picture class="pc"><source type="image/avif" srcset="r/3U2A4160-480.avif 480w, r/3U2A4160-800.avif 800w, r/3U2A4160-1200.avif 1200w" sizes="(max-width:820px) 98vw, 33vw"><source type="image/webp" srcset="r/3U2A4160-480.webp 480w, r/3U2A4160-800.webp 800w, r/3U2A4160-1200.webp 1200w" sizes="(max-width:820px) 98vw, 33vw"><img src="img/3U2A4160.jpg" alt="The ceremony among tall pines, guests seated on both sides" fetchpriority="high"></picture></div>
-    <div class="ph card"><picture class="pc"><source type="image/avif" srcset="r/A91A8403-480.avif 480w, r/A91A8403-800.avif 800w, r/A91A8403-1200.avif 1200w" sizes="(max-width:820px) 45vw, 33vw"><source type="image/webp" srcset="r/A91A8403-480.webp 480w, r/A91A8403-800.webp 800w, r/A91A8403-1200.webp 1200w" sizes="(max-width:820px) 45vw, 33vw"><img src="img/A91A8403.jpg" alt="The couple holding hands during the vows, in black and white"></picture></div>
-    <div class="ph card"><picture class="pc"><source type="image/avif" srcset="r/A91A8559-480.avif 480w, r/A91A8559-800.avif 800w, r/A91A8559-1200.avif 1200w" sizes="(max-width:820px) 45vw, 33vw"><source type="image/webp" srcset="r/A91A8559-480.webp 480w, r/A91A8559-800.webp 800w, r/A91A8559-1200.webp 1200w" sizes="(max-width:820px) 45vw, 33vw"><img src="img/A91A8559.jpg" alt="The couple kissing on the dock" style="object-position:42% 50%"></picture></div>
+  <div class="i-cover">
+    <div class="ph big"><picture class="pc"><source type="image/avif" srcset="r/A91A8559-480.avif 480w, r/A91A8559-800.avif 800w, r/A91A8559-1200.avif 1200w" sizes="(max-width:820px) 100vw, 99vw"><source type="image/webp" srcset="r/A91A8559-480.webp 480w, r/A91A8559-800.webp 800w, r/A91A8559-1200.webp 1200w" sizes="(max-width:820px) 100vw, 99vw"><img src="img/A91A8559.jpg" alt="The couple kissing on the dock" fetchpriority="high"></picture></div>
+    <figure class="ph small"><picture class="pc"><source type="image/avif" srcset="r/A91A8403-480.avif 480w, r/A91A8403-800.avif 800w, r/A91A8403-1200.avif 1200w" sizes="(max-width:820px) 32vw, 16vw"><source type="image/webp" srcset="r/A91A8403-480.webp 480w, r/A91A8403-800.webp 800w, r/A91A8403-1200.webp 1200w" sizes="(max-width:820px) 32vw, 16vw"><img src="img/A91A8403.jpg" alt="The couple holding hands during the vows, in black and white" loading="lazy"></picture></figure>
   </div>
 </section>
 
